@@ -1,0 +1,21 @@
+4 CAROUSEL STYLES — free Claude Code skills by NextPhase
+
+What's inside
+1. Style sheet carousel: 8 looks (Midnight, Archival, Celestial, Chalk, Sun-Faded, Sky-Blue,
+   Cobalt Groove, Surf). $0 with free photos, or paid with Higgsfield. Cobalt Groove can move
+   (8-second motion loops, $0).
+2. Engaging carousel: 5 video slides that tell a story out loud (free voice + your own music +
+   real photos). $0.
+3. Seamless carousel: one big picture across 5 slides, your own photos cut out, things crossing
+   from slide to slide. $0, Mac only.
+4. $0 carousel: the style sheet carousel made by a free open model (GLM 5.3 Flash) in OpenCode.
+   No subscription at all.
+
+How to install
+1. Make a folder for your carousels (for example "My Carousels") and put this zip in it.
+2. Open Claude Code in that folder.
+3. Open "INSTALL PROMPT (copy-paste).txt", copy everything, paste it into Claude Code, press Enter.
+4. When it says it's done, close Claude Code, open it again in the same folder, type /model and pick
+   Opus, then say: make me a carousel
+
+Stuck? Come to the weekly call in the Skool community, or make a post there.

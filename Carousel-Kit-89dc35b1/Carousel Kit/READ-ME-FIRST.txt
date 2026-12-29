@@ -1,0 +1,60 @@
+CAROUSEL KIT — install in 2 minutes
+====================================
+
+Makes finished Instagram carousels (1080 x 1350) for your account, in Claude Code.
+You answer a few questions; Claude writes, designs and renders every slide.
+
+WHAT YOU NEED
+  - A Mac (recommended) or PC with Claude Code installed
+  - Python 3.9 or newer (Macs usually have it; otherwise python.org)
+  - Nothing else. The free mode costs $0 and runs on your computer.
+
+INSTALL
+  1. Put Carousel-Kit.zip in your Downloads folder (don't unzip it yourself).
+  2. Make a folder for your carousels (e.g. Desktop/my-carousels) and open
+     Claude Code in it.
+  3. Open PASTE-INTO-CLAUDE-CODE.txt, copy everything, paste it into Claude Code.
+     Claude installs the kit, checks your computer, and asks its first questions.
+
+  Next time, just open Claude Code in the same folder and type:  /carousel
+
+WHAT CLAUDE WILL ASK
+  - Your Instagram handle (and a footer line, optional)
+  - Your niche / business
+  - The topic (or it suggests some)
+  - Do you have your own photos?
+      YES -> drag the photos (or a folder) into the chat, or drop them into
+             carousel/my-images/inbox/. iPhone HEIC photos are fine.
+             Claude turns them into editorial slides. Your photos stay on
+             your computer.
+      NO  -> Claude opens a gallery of 6 style sheets (STYLES.html).
+             Pick one by number, then choose:
+               FREE ($0)  - built on your computer with free-to-use photos
+               PAID       - AI images painted from the style sheet
+                            (Higgsfield if connected, or a kie.ai key in .env)
+  - Should it research the facts, or will you provide them
+  - 5, 6 or 7 slides
+
+  Claude shows you the full plan first. Nothing is built, and nothing paid is
+  spent, until you approve.
+
+WHERE YOUR CAROUSELS GO
+  carousel/output/<name>/01.png, 02.png ...  (ready to post)
+
+THE 6 STYLES
+  1 Midnight Bioluminescent   4 Chalk-on-Ground Editorial
+  2 Archival Swiss Poster     5 Sun-Faded Photo Poster
+  3 Celestial Collage         6 Sky-Blue Tech Poster
+  + 5 layouts for your own photos.
+  Have your own style sheet? Give Claude the image and it builds a new style.
+
+PAID MODE (optional)
+  Higgsfield: connect the Higgsfield connector in Claude.
+  kie.ai: rename .env.example to .env and paste your KIE_API_KEY.
+
+NOTES
+  - Headlines and numbers are always rendered as real text, never by AI,
+    so they're sharp and spelled right.
+  - Free photos come from Wikimedia Commons and are credited on the slide.
+  - Company logos belong to their owners; they're used to identify the
+    subject of a post.

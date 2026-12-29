@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="_ds/design-system-b7a390d0-53b9-443e-8519-30b5a2648921/_ds_bundle.js"></script>
+<script src="./image-slot.js"></script>
+<style>
+:root{--bg:hsl(0 0% 0%);--fg:hsl(0 0% 100%);--mf:hsl(240 4% 66%);--bd:hsl(0 0% 18%);}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5;}
+a{color:var(--fg);text-decoration:none;transition:color .2s ease;}
+a:hover{color:var(--mf);}
+button{font-family:inherit;}
+.liquid-glass{background:rgba(255,255,255,0.01);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:none;box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden;}
+.liquid-glass::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;}
+.liquid-btn{position:relative;isolation:isolate;overflow:hidden;border:none;background:rgba(255,255,255,0.02);transition:transform .2s ease;}
+.liquid-btn::before{content:'';position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;backdrop-filter:url("#liquidGlassFilter") blur(2px);-webkit-backdrop-filter:blur(3px);}
+.liquid-btn::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:0 0 8px rgba(0,0,0,0.03),0 2px 6px rgba(0,0,0,0.08),inset 3px 3px 0.5px -3.5px rgba(255,255,255,0.09),inset -3px -3px 0.5px -3.5px rgba(255,255,255,0.85),inset 1px 1px 1px -0.5px rgba(255,255,255,0.6),inset -1px -1px 1px -0.5px rgba(255,255,255,0.6),inset 0 0 6px 6px rgba(255,255,255,0.12),inset 0 0 2px 2px rgba(255,255,255,0.06),0 0 12px rgba(0,0,0,0.15);}
+.liquid-btn:hover{transform:scale(1.05);}
+.liquid-btn:active{transform:scale(0.97);}
+@media(prefers-reduced-motion:reduce){.liquid-btn{transition:none;}.liquid-btn:hover,.liquid-btn:active{transform:none;}}
+.rail-item .rail-label{opacity:0;transform:translateX(6px);transition:opacity .22s ease,transform .22s ease;pointer-events:none;}
+.rail-item:hover .rail-label{opacity:1;transform:translateX(0);}
+.rail-item:hover .rail-dot{transform:scale(1.55);}
+@media(max-width:767px){.rail{display:none !important;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.rail,.rail *{transition:none !important;}}
+.desktop-nav{display:none;margin-left:auto;}
+.mobile-toggle{display:flex;align-items:center;justify-content:center;margin-left:auto;}
+@media(min-width:1060px){.desktop-nav{display:flex;}.mobile-toggle{display:none;}}
+.desktop-nav>a{white-space:nowrap;}
+@media(min-width:1060px) and (max-width:1160px){.desktop-nav{gap:1.5rem !important;}}
+</style>
+</helmet>
+
+<div style="min-height:100vh;background:linear-gradient(180deg,#04141f 0px,#04141f 100px,#000000 100px);color:var(--fg);">
+
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;" focusable="false"><defs><filter id="liquidGlassFilter" color-interpolation-filters="sRGB" x="-50%" y="-50%" width="200%" height="200%"><feTurbulence type="fractalNoise" baseFrequency="0.05 0.05" numOctaves="1" seed="1" result="turbulence"></feTurbulence><feGaussianBlur in="turbulence" stdDeviation="2" result="blurredNoise"></feGaussianBlur><feDisplacementMap in="SourceGraphic" in2="blurredNoise" scale="70" xChannelSelector="R" yChannelSelector="B" result="displaced"></feDisplacementMap><feGaussianBlur in="displaced" stdDeviation="4" result="finalBlur"></feGaussianBlur><feComposite in="finalBlur" in2="finalBlur" operator="over"></feComposite></filter></defs></svg>
+
+<header style="position:sticky;top:0;z-index:50;background: {{ headerBg }};backdrop-filter:blur(0px) saturate(100%);-webkit-backdrop-filter:blur(0px) saturate(100%);border-bottom:1px solid rgba(255,255,255,0.06);transition:background .35s ease, backdrop-filter .35s ease, -webkit-backdrop-filter .35s ease, box-shadow .35s ease;" style-hover="background:rgba(255,255,255,0.07);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);box-shadow:inset 0 1px 1px rgba(255,255,255,0.18);">
+  <nav style="max-width:80rem;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:1.5rem 2rem;">
+    <a href="#top" style="display:flex;align-items:center;gap:.7rem;white-space:nowrap;flex-shrink:0;font-family:'Instrument Serif',serif;font-size:1.875rem;letter-spacing:-0.02em;transition:color .25s ease;color: {{ navInk }};"></a>
+    <div class="desktop-nav" style="align-items:center;gap:2.25rem;">
+      <a href="#services" style="font-size:.875rem;font-weight:700;color: {{ navInk }};text-shadow: {{ navShadow }};transition:color .25s ease,text-shadow .25s ease;" style-hover="opacity:.62;">Services</a>
+      <a href="#how" style="font-size:.875rem;font-weight:700;color: {{ navInk }};text-shadow: {{ navShadow }};transition:color .25s ease,text-shadow .25s ease;" style-hover="opacity:.62;">How It Works</a>
+      <a href="#team" style="font-size:.875rem;font-weight:700;color: {{ navInk }};text-shadow: {{ navShadow }};transition:color .25s ease,text-shadow .25s ease;" style-hover="opacity:.62;">Our Team</a>
+      <a href="#areas" style="font-size:.875rem;font-weight:700;color: {{ navInk }};text-shadow: {{ navShadow }};transition:color .25s ease,text-shadow .25s ease;" style-hover="opacity:.62;">Service Areas</a>
+      <a href="#faq" style="font-size:.875rem;font-weight:700;color: {{ navInk }};text-shadow: {{ navShadow }};transition:color .25s ease,text-shadow .25s ease;" style-hover="opacity:.62;">FAQ</a>
+      <a href="#estimate" class="liquid-btn" style="border-radius:9999px;padding:.625rem 1.5rem;font-size:.875rem;font-weight:500;display:inline-block;background: {{ navCtaBg }};color: {{ navCtaInk }};">Get My Free Estimate</a>
+    </div>
+    <button class="mobile-toggle liquid-glass" onClick="{{ toggleMenu }}" aria-label="Menu" style="border-radius:9999px;width:44px;height:44px;cursor:pointer;color: {{ navInk }};">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+    </button>
+  </nav>
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="liquid-glass" style="margin:0 1.5rem 1rem;border-radius:1.25rem;padding:1.25rem;display:flex;flex-direction:column;gap:.25rem;">
+      <a href="#services" onClick="{{ closeMenu }}" style="font-size:.95rem;color:var(--mf);padding:.6rem .25rem;">Services</a>
+      <a href="#how" onClick="{{ closeMenu }}" style="font-size:.95rem;color:var(--mf);padding:.6rem .25rem;">How It Works</a>
+      <a href="#team" onClick="{{ closeMenu }}" style="font-size:.95rem;color:var(--mf);padding:.6rem .25rem;">Our Team</a>
+      <a href="#areas" onClick="{{ closeMenu }}" style="font-size:.95rem;color:var(--mf);padding:.6rem .25rem;">Service Areas</a>
+      <a href="#faq" onClick="{{ closeMenu }}" style="font-size:.95rem;color:var(--mf);padding:.6rem .25rem;">FAQ</a>
+      <a href="#estimate" onClick="{{ closeMenu }}" class="liquid-glass" style="border-radius:9999px;padding:.75rem;font-size:.9rem;color:var(--fg);text-align:center;margin-top:.5rem;">Get My Free Estimate</a>
+    </div>
+  </sc-if>
+</header>
+
+<main id="top">
+
+<section style="position:relative;margin-top:-75px;background-image:url('uploads/BUILD-09039620.png');background-size:cover;background-position:center top;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:14rem 1.5rem 15rem;min-height:100vh;justify-content:center;">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 45%,rgba(0,0,0,0.45) 75%,rgba(0,0,0,0.92) 100%);pointer-events:none;"></div>
+  <div style="position:relative;width:100%;max-width:80rem;margin:0 auto;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:3rem;">
+    <div style="display:flex;flex-direction:column;align-items:flex-start;">
+      <a href="#estimate" class="liquid-btn" style="border-radius:9999px;padding:1.25rem 3.5rem;font-size:1rem;font-weight:500;color:var(--fg);display:inline-block;cursor:pointer;">Get My Free Estimate</a>
+      <p style="font-size:.875rem;color:rgba(255,255,255,0.85);margin-top:1.5rem;">Or call/text us at <a href="tel:+10000000000" style="color:var(--fg);">(XXX) XXX-XXXX</a></p>
+    </div>
+    <div style="transform:translate(0px,206px);position:relative;">
+      <div style="position:absolute;top:-76px;right:-16px;width:190px;aspect-ratio:1.78;z-index:2;transition:transform .45s cubic-bezier(.22,1,.36,1);cursor:pointer;" style-hover="transform:translate(-14px,-16px) rotate(-3deg);">
+        <div class="liquid-btn" style="position:absolute;inset:0;border-radius:1rem;background:transparent;"></div>
+        <img src="uploads/hf_20260812_200745_092a081a-0f31-474e-8765-e6dbe93f81b0-Photoroom.png" alt="Excavator" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,0.55));">
+      </div>
+      <div class="liquid-btn" style="border-radius:1.15rem;padding:1.4rem 1.6rem;max-width:21rem;text-align:left;">
+        <p style="font-size:.625rem;text-transform:uppercase;letter-spacing:0.18em;color:rgba(255,255,255,0.55);margin:0;">Your Protection</p>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.3125rem;line-height:1.2;margin:.45rem 0 0;color:#fff;">Every crew carries a $25,000 license bond.</h3>
+        <p style="font-size:.8125rem;line-height:1.55;color:rgba(255,255,255,0.72);margin:.6rem 0 0;">California law requires it. You can claim against it for abandonment, unauthorized changes to plans, substandard work, or financial harm.</p>
+        <p style="font-size:.625rem;line-height:1.5;color:rgba(255,255,255,0.45);margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid rgba(255,255,255,0.12);">Raised to $25,000 Jan 1, 2023 under SB 607.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div style="border-top:1px solid rgba(255,255,255,0.08);">
+  <div style="max-width:80rem;margin:0 auto;display:flex;justify-content:center;align-items:center;gap:2rem;flex-wrap:wrap;padding:3rem 1.5rem;">
+    <div style="display:flex;align-items:center;gap:.6rem;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+      <span style="font-size:.875rem;color:var(--mf);">Licensed &amp; insured crews</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:.6rem;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+      <span style="font-size:.875rem;color:var(--mf);">Financing available</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:.6rem;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M16 13H8"></path><path d="M16 17H8"></path><path d="M10 9H8"></path></svg>
+      <span style="font-size:.875rem;color:var(--mf);">Free, no-pressure estimates</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:.6rem;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+      <span style="font-size:.875rem;color:var(--mf);">Serving the Central Valley</span>
+    </div>
+  </div>
+</div>
+
+<section id="services" style="border-top:1px solid rgba(255,255,255,0.08);">
+  <div style="max-width:80rem;margin:0 auto;padding:7rem 1.5rem;">
+    <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--mf);margin:0 0 1.5rem;">What We Handle</p>
+    <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(2.25rem,5vw,3.75rem);line-height:1;letter-spacing:-1.8px;margin:0;max-width:56rem;">Six services, <em style="font-style:normal;color:var(--mf);">one point of contact.</em></h2>
+    <p style="color:var(--mf);font-size:clamp(1rem,2vw,1.125rem);max-width:42rem;margin-top:1.5rem;line-height:1.65;">No chasing down six different contractors, six different schedules, and six different people who don't call back.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:4rem;">
+
+      <div class="liquid-glass" style="border-radius:1.5rem;padding:2rem;transition:transform .2s ease;" style-hover="transform:scale(1.02);">
+        <div style="position:absolute;inset:0;z-index:0;"><image-slot id="svc-roofing" shape="rect" placeholder="Drop a roofing photo" style="width:100%;height:100%;"></image-slot></div>
+        <div style="position:relative;z-index:2;pointer-events:none;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><path d="M9 22V12h6v10"></path></svg>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.5rem;margin:1.5rem 0 0;text-shadow:0 2px 14px rgba(0,0,0,0.75);">Roofing</h3>
+        <p style="font-size:.875rem;color:rgba(255,255,255,0.95);line-height:1.65;margin-top:.75rem;text-shadow:0 1px 10px rgba(0,0,0,0.8);">Repairs, replacements, and storm damage. Inspected fast, quoted honestly.</p>
+        </div>
+      </div>
+
+      <div class="liquid-glass" style="border-radius:1.5rem;padding:2rem;transition:transform .2s ease;" style-hover="transform:scale(1.02);">
+        <div style="position:absolute;inset:0;z-index:0;"><image-slot id="svc-ac" shape="rect" placeholder="Drop an AC photo" style="width:100%;height:100%;"></image-slot></div>
+        <div style="position:relative;z-index:2;pointer-events:none;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"></path><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"></path><path d="M9.8 4.4A2 2 0 1 1 11 8H2"></path></svg>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.5rem;margin:1.5rem 0 0;text-shadow:0 2px 14px rgba(0,0,0,0.75);">Air Conditioning</h3>
+        <p style="font-size:.875rem;color:rgba(255,255,255,0.95);line-height:1.65;margin-top:.75rem;text-shadow:0 1px 10px rgba(0,0,0,0.8);">Valley summers don't wait. Installs, replacements, and system upgrades.</p>
+        </div>
+      </div>
+
+      <div class="liquid-glass" style="border-radius:1.5rem;padding:2rem;transition:transform .2s ease;" style-hover="transform:scale(1.02);">
+        <div style="position:absolute;inset:0;z-index:0;"><image-slot id="svc-landscaping" shape="rect" placeholder="Drop a landscaping photo" style="width:100%;height:100%;"></image-slot></div>
+        <div style="position:relative;z-index:2;pointer-events:none;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"></path><path d="M7 16v6"></path><path d="M13 19v3"></path><path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5"></path></svg>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.5rem;margin:1.5rem 0 0;text-shadow:0 2px 14px rgba(0,0,0,0.75);">Landscaping</h3>
+        <p style="font-size:.875rem;color:rgba(255,255,255,0.95);line-height:1.65;margin-top:.75rem;text-shadow:0 1px 10px rgba(0,0,0,0.8);">Front-yard curb appeal to full backyard builds, designed for Valley climate.</p>
+        </div>
+      </div>
+
+      <div class="liquid-glass" style="border-radius:1.5rem;padding:2rem;transition:transform .2s ease;" style-hover="transform:scale(1.02);">
+        <div style="position:absolute;inset:0;z-index:0;"><image-slot id="svc-concrete" shape="rect" placeholder="Drop a concrete photo" style="width:100%;height:100%;"></image-slot></div>
+        <div style="position:relative;z-index:2;pointer-events:none;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path></svg>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.5rem;margin:1.5rem 0 0;text-shadow:0 2px 14px rgba(0,0,0,0.75);">Concrete</h3>
+        <p style="font-size:.875rem;color:rgba(255,255,255,0.95);line-height:1.65;margin-top:.75rem;text-shadow:0 1px 10px rgba(0,0,0,0.8);">Driveways, patios, walkways, and slabs poured to last decades.</p>
+        </div>
+      </div>
+
+      <div class="liquid-glass" style="border-radius:1.5rem;padding:2rem;transition:transform .2s ease;" style-hover="transform:scale(1.02);">
+        <div style="position:absolute;inset:0;z-index:0;"><image-slot id="svc-windows" shape="rect" placeholder="Drop a windows photo" style="width:100%;height:100%;"></image-slot></div>
+        <div style="position:relative;z-index:2;pointer-events:none;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.5rem;margin:1.5rem 0 0;text-shadow:0 2px 14px rgba(0,0,0,0.75);">Windows</h3>
+        <p style="font-size:.875rem;color:rgba(255,255,255,0.95);line-height:1.65;margin-top:.75rem;text-shadow:0 1px 10px rgba(0,0,0,0.8);">Energy-efficient replacements that cut your cooling bill and quiet the street.</p>
+        </div>
+      </div>
+
+      <div class="liquid-glass" style="border-radius:1.5rem;padding:2rem;transition:transform .2s ease;" style-hover="transform:scale(1.02);">
+        <div style="position:absolute;inset:0;z-index:0;"><image-slot id="svc-patios" shape="rect" placeholder="Drop a patio photo" style="width:100%;height:100%;"></image-slot></div>
+        <div style="position:relative;z-index:2;pointer-events:none;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10.06 10.06 0 0 0-20 0Z"></path><path d="M12 12v8a2 2 0 0 0 4 0"></path><path d="M12 2v1"></path></svg>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.5rem;margin:1.5rem 0 0;text-shadow:0 2px 14px rgba(0,0,0,0.75);">Covered Patios</h3>
+        <p style="font-size:.875rem;color:rgba(255,255,255,0.95);line-height:1.65;margin-top:.75rem;text-shadow:0 1px 10px rgba(0,0,0,0.8);">Shade structures and patio covers that make your backyard usable in August.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="timeline" style="border-top:1px solid rgba(255,255,255,0.08);">
+  <div style="max-width:80rem;margin:0 auto;padding:7rem 1.5rem;">
+    <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--mf);margin:0 0 1.5rem;">Typical Build Timeline</p>
+    <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(2.25rem,5vw,3.75rem);line-height:1;letter-spacing:-1.8px;margin:0;max-width:52rem;">From bare ground to <em style="font-style:normal;color:var(--mf);">finished build.</em></h2>
+    <div style="margin-top:4rem;">
+      <div data-timeline="1" style="position:relative;aspect-ratio:16/9;border-radius:1rem;overflow:hidden;background:#0b0b0b;">
+        <video data-clip="0" src="uploads/hf_20260812_192624_d81aa338-80fb-4f4e-8626-0e6ad7c557b5.mp4" onEnded="{{ nextStage }}" muted="true" playsInline="true" preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s ease-in-out;opacity: {{ op0 }};z-index: {{ z0 }};"></video>
+        <video data-clip="1" src="uploads/hf_20260812_193439_feb96577-293a-4c96-946d-0e29bc0dc92f.mp4" onEnded="{{ nextStage }}" muted="true" playsInline="true" preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s ease-in-out;opacity: {{ op1 }};z-index: {{ z1 }};"></video>
+        <video data-clip="2" src="uploads/hf_20260812_193858_d116a414-90bc-4bf7-8bfd-8bbe2d90ded5.mp4" onEnded="{{ nextStage }}" muted="true" playsInline="true" preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s ease-in-out;opacity: {{ op2 }};z-index: {{ z2 }};"></video>
+        <div style="position:absolute;z-index:10;left:clamp(1.25rem,4vw,3.5rem);top:66%;transform:translateY(-50%);max-width:80%;pointer-events:none;">
+          <h3 style="font-family:'Inter',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(1.75rem,5vw,4rem);line-height:1.02;letter-spacing:-0.02em;color:#fff;margin:0;text-shadow:0 2px 10px rgba(0,0,0,0.85),0 6px 40px rgba(0,0,0,0.7);transition:opacity .5s ease;">{{ stageTitle }}</h3>
+          <p style="font-size:clamp(.6875rem,1.1vw,.8125rem);font-weight:800;letter-spacing:0.09em;text-transform:uppercase;color:#fff;margin:1.25rem 0 0;text-shadow:0 2px 10px rgba(0,0,0,0.85);">{{ stageWeeks }}</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:3px;margin-top:1rem;">
+        <div onClick="{{ go0 }}" style="position:relative;flex:1;height:28px;border-radius:2px;border:1px solid rgba(255,255,255,0.45);overflow:hidden;cursor:pointer;">
+          <div data-fill="0" style="position:absolute;left:0;top:0;bottom:0;background:#F05A0F;width:0;"></div>
+          <span style="position:absolute;left:.5rem;top:50%;transform:translateY(-50%);font-size:.75rem;font-weight:700;color:#fff;">01</span>
+        </div>
+        <div onClick="{{ go1 }}" style="position:relative;flex:1;height:28px;border-radius:2px;border:1px solid rgba(255,255,255,0.45);overflow:hidden;cursor:pointer;">
+          <div data-fill="1" style="position:absolute;left:0;top:0;bottom:0;background:#F05A0F;width:0;"></div>
+          <span style="position:absolute;left:.5rem;top:50%;transform:translateY(-50%);font-size:.75rem;font-weight:700;color:#fff;">02</span>
+        </div>
+        <div onClick="{{ go2 }}" style="position:relative;flex:1;height:28px;border-radius:2px;border:1px solid rgba(255,255,255,0.45);overflow:hidden;cursor:pointer;">
+          <div data-fill="2" style="position:absolute;left:0;top:0;bottom:0;background:#F05A0F;width:0;"></div>
+          <span style="position:absolute;left:.5rem;top:50%;transform:translateY(-50%);font-size:.75rem;font-weight:700;color:#fff;">03</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="border-top:1px solid rgba(255,255,255,0.08);">
+  <div style="max-width:80rem;margin:0 auto;padding:7rem 1.5rem;">
+    <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--mf);margin:0 0 1.5rem;">The Process</p>
+    <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(2.25rem,5vw,3.75rem);line-height:1;letter-spacing:-1.8px;margin:0;">Three steps. That's it.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:3rem;margin-top:4rem;">
+      <div>
+        <div style="font-family:'Instrument Serif',serif;font-size:3.75rem;line-height:1;color:rgba(153,158,166,0.4);">01</div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.5rem;margin:1rem 0 0;">Tell us what you need</h3>
+        <p style="font-size:.875rem;color:rgba(255,255,255,0.95);line-height:1.65;margin-top:.75rem;text-shadow:0 1px 10px rgba(0,0,0,0.8);">Fill out the form or call us. Takes two minutes, no obligation and no sales pressure.</p>
+      </div>
+      <div>
+        <div style="font-family:'Instrument Serif',serif;font-size:3.75rem;line-height:1;color:rgba(153,158,166,0.4);">02</div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.5rem;margin:1rem 0 0;">Get matched and quoted</h3>
+        <p style="font-size:.875rem;color:rgba(255,255,255,0.95);line-height:1.65;margin-top:.75rem;text-shadow:0 1px 10px rgba(0,0,0,0.8);">We send the right vetted crew for your trade. You get a clear, itemized estimate, free.</p>
+      </div>
+      <div>
+        <div style="font-family:'Instrument Serif',serif;font-size:3.75rem;line-height:1;color:rgba(153,158,166,0.4);">03</div>
+        <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.5rem;margin:1rem 0 0;">Work gets done</h3>
+        <p style="font-size:.875rem;color:rgba(255,255,255,0.95);line-height:1.65;margin-top:.75rem;text-shadow:0 1px 10px rgba(0,0,0,0.8);">Your crew handles the build. We stay involved through completion, so you always have someone to call.</p>
+      </div>
+    </div>
+    <div style="display:flex;justify-content:center;margin-top:4rem;">
+      <a href="#estimate" class="liquid-btn" style="border-radius:9999px;padding:1rem 2.5rem;font-size:.875rem;font-weight:500;color:var(--fg);display:inline-block;">Start With a Free Estimate</a>
+    </div>
+  </div>
+</section>
+
+<div data-light="1" style="background:#ffffff;color:#0f1110;">
+<section id="why" style="border-top:1px solid rgba(0,0,0,0.10);">
+  <div style="max-width:80rem;margin:0 auto;padding:4.5rem 1.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem;align-items:center;">
+    <div>
+      <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:#5f6563;margin:0 0 1.5rem;">Why Us</p>
+      <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(1.5rem,3vw,2.25rem);line-height:1.05;letter-spacing:-0.8px;margin:0 0 2.5rem;">Why homeowners call us first.</h2>
+      <div style="border-left:1px solid rgba(0,0,0,0.14);padding-left:1.5rem;display:flex;flex-direction:column;gap:2rem;">
+        <div>
+          <div style="color:#0f1110;font-size:1.125rem;">Every crew is vetted</div>
+          <div style="font-size:.875rem;color:#5f6563;line-height:1.65;margin-top:.4rem;">We check licensing, insurance, and past work before a contractor joins our network. If they don't hold up, they don't work under our name.</div>
+        </div>
+        <div>
+          <div style="color:#0f1110;font-size:1.125rem;">Financing available</div>
+          <div style="font-size:.875rem;color:#5f6563;line-height:1.65;margin-top:.4rem;">A new roof or AC system shouldn't have to wait for tax season. Ask about payment options on your estimate call.</div>
+        </div>
+        <div>
+          <div style="color:#0f1110;font-size:1.125rem;">Quality materials, no bait-and-switch</div>
+          <div style="font-size:.875rem;color:#5f6563;line-height:1.65;margin-top:.4rem;">We quote real materials and install them. What's on the estimate is what goes on your house.</div>
+        </div>
+        <div>
+          <div style="color:#0f1110;font-size:1.125rem;">One number for six trades</div>
+          <div style="font-size:.875rem;color:#5f6563;line-height:1.65;margin-top:.4rem;">Doing the roof and the patio? You're not managing two contractors and two schedules.</div>
+        </div>
+        <div>
+          <div style="color:#0f1110;font-size:1.125rem;">We show up</div>
+          <div style="font-size:.875rem;color:#5f6563;line-height:1.65;margin-top:.4rem;">Straight answers, on-time crews, and someone who picks up the phone when you have a question.</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div style="border-radius:1.25rem;aspect-ratio:4/5;overflow:hidden;background:#f6f7f7;border:1px solid rgba(0,0,0,0.08);">
+        <image-slot id="why-us-house" shape="rect" fit="cover" placeholder="Drop a finished-renovation photo" style="width:100%;height:100%;"></image-slot>
+      </div>
+      <p style="font-family:'Instrument Serif',serif;font-size:clamp(1.125rem,1.9vw,1.5rem);line-height:1.35;margin:1.5rem 0 0;">You call us, not a contractor who's stopped answering.</p>
+      <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:#5f6563;margin-top:.75rem;">How We Work</p>
+    </div>
+  </div>
+</section>
+
+<section id="team" style="border-top:1px solid rgba(0,0,0,0.10);">
+  <div style="max-width:80rem;margin:0 auto;padding:4.5rem 1.5rem;">
+    <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:#5f6563;margin:0 0 1.5rem;">Our Team</p>
+    <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(1.5rem,3vw,2.25rem);line-height:1.05;letter-spacing:-0.8px;margin:0;max-width:52rem;">Built by people who've <em style="font-style:normal;color:#5f6563;">been on the jobsite.</em></h2>
+    <div style="background:#3b4240;margin:2rem auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:62rem;">
+      <div style="position:relative;min-height:17rem;background-image:radial-gradient(rgba(255,255,255,0.16) 1.5px,transparent 1.5px);background-size:14px 14px;background-position:10px 10px;">
+        <div style="position:absolute;left:0;bottom:0;width:66%;max-width:12.5rem;aspect-ratio:3/4;">
+          <div style="position:absolute;inset:0;filter:grayscale(1) contrast(1.05);">
+            <image-slot id="team-quote-photo" shape="rect" fit="cover" src="uploads/jad%20profile%20picture.jpg" placeholder="Drop a headshot" style="width:100%;height:100%;"></image-slot>
+          </div>
+        <div style="position:absolute;right:0;bottom:0;width:2.5rem;height:2.5rem;background:#F2643F;display:flex;align-items:flex-start;justify-content:center;padding-top:.35rem;z-index:3;">
+          <span style="font-family:'Instrument Serif',serif;font-size:1.5rem;line-height:1;color:#111;font-style:italic;">&rdquo;</span>
+        </div>
+        </div>
+      </div>
+      <div style="padding:clamp(1.25rem,2.4vw,2rem);display:flex;flex-direction:column;justify-content:space-between;gap:1.75rem;">
+        <p style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(1rem,1.7vw,1.3125rem);line-height:1.35;letter-spacing:-0.01em;color:#fff;margin:0;text-wrap:pretty;">We came up in the trades &mdash; roofing in July, concrete before sunrise. That's why every crew in this network gets checked before they carry our name, and why there's a real person on the other end of the phone. You call us, not a contractor who's stopped answering.</p>
+        <div style="font-family:'SFMono-Regular',Menlo,Consolas,monospace;font-size:.6875rem;letter-spacing:0.1em;text-transform:uppercase;color:#9ba1a1;line-height:1.9;">
+          <div>[Name]</div>
+          <div>Founder</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="areas" style="border-top:1px solid rgba(0,0,0,0.10);">
+  <div style="max-width:80rem;margin:0 auto;padding:4.5rem 1.5rem;">
+    <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:#5f6563;margin:0 0 1.5rem;">Where We Work</p>
+    <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(1.5rem,3vw,2.25rem);line-height:1.05;letter-spacing:-0.8px;margin:0;max-width:52rem;">Serving homeowners across the Central Valley.</h2>
+    <p style="color:#5f6563;font-size:.9375rem;max-width:42rem;margin-top:1.5rem;line-height:1.65;">We work throughout Kings County and the surrounding Valley.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.5rem;">
+      <span style="border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:#0f1110;border:1px solid rgba(0,0,0,0.16);background:#fafafa;">Hanford</span>
+      <span style="border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:#0f1110;border:1px solid rgba(0,0,0,0.16);background:#fafafa;">Lemoore</span>
+      <span style="border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:#0f1110;border:1px solid rgba(0,0,0,0.16);background:#fafafa;">Visalia</span>
+      <span style="border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:#0f1110;border:1px solid rgba(0,0,0,0.16);background:#fafafa;">Tulare</span>
+      <span style="border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:#0f1110;border:1px solid rgba(0,0,0,0.16);background:#fafafa;">Fresno</span>
+      <span style="border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:#0f1110;border:1px solid rgba(0,0,0,0.16);background:#fafafa;">Selma</span>
+      <span style="border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:#0f1110;border:1px solid rgba(0,0,0,0.16);background:#fafafa;">Corcoran</span>
+      <span style="border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:#0f1110;border:1px solid rgba(0,0,0,0.16);background:#fafafa;">Armona</span>
+    </div>
+    <p style="font-size:.875rem;color:#5f6563;margin-top:2rem;">Don't see your town? Call us anyway. If we cover it, we'll tell you straight.</p>
+  </div>
+</section>
+
+<section id="faq" style="border-top:1px solid rgba(0,0,0,0.10);">
+  <div style="max-width:80rem;margin:0 auto;padding:4.5rem 1.5rem;">
+    <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:#5f6563;margin:0 0 1.5rem;text-align:center;">Frequently Asked Questions</p>
+    <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(1.5rem,3vw,2.25rem);line-height:1.05;letter-spacing:-0.8px;margin:0;text-align:center;">Straight answers.</h2>
+    <div style="max-width:44rem;margin:2.5rem auto 0;">
+      <sc-for list="{{ faqs }}" as="faq" hint-placeholder-count="6">
+        <div style="border-bottom:1px solid rgba(0,0,0,0.10);">
+          <button onClick="{{ faq.toggle }}" style="width:100%;background:none;border:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.5rem 0;cursor:pointer;text-align:left;color:#0f1110;">
+            <span style="font-family:'Instrument Serif',serif;font-size:1.125rem;">{{ faq.q }}</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--mf)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;transition:transform .25s ease;transform: {{ faq.rot }};"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <sc-if value="{{ faq.isOpen }}" hint-placeholder-val="{{ false }}">
+            <p style="font-size:.875rem;color:#5f6563;line-height:1.65;padding-bottom:1.5rem;margin:0;max-width:42rem;">{{ faq.a }}</p>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="estimate" style="border-top:1px solid rgba(0,0,0,0.10);">
+  <div style="max-width:80rem;margin:0 auto;text-align:center;padding:6rem 1.5rem;">
+    <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(1.75rem,4vw,2.75rem);line-height:1;letter-spacing:-1.2px;max-width:56rem;margin:0 auto;">Ready for <em style="font-style:normal;color:#5f6563;">a real quote?</em></h2>
+    <p style="color:#5f6563;font-size:.9375rem;max-width:36rem;margin:2rem auto 0;line-height:1.65;">Tell us about your project and we'll get you a free estimate from a vetted Valley crew, usually within 48 hours.</p>
+    <form onSubmit="{{ noSubmit }}" style="border-radius:1.25rem;padding:1.75rem;max-width:34rem;margin:2.5rem auto 0;text-align:left;background:#fafafa;border:1px solid rgba(0,0,0,0.10);">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;">
+        <input type="text" placeholder="Name" style="border-radius:1rem;border:1px solid rgba(0,0,0,0.18);background:#ffffff;padding:.875rem 1.25rem;font-size:.875rem;color:#0f1110;outline:none;transition:border-color .2s ease;font-family:'Inter',sans-serif;" style-focus="border-color:rgba(255,255,255,0.55);">
+        <input type="tel" placeholder="Phone" style="border-radius:1rem;border:1px solid rgba(0,0,0,0.18);background:#ffffff;padding:.875rem 1.25rem;font-size:.875rem;color:#0f1110;outline:none;transition:border-color .2s ease;font-family:'Inter',sans-serif;" style-focus="border-color:rgba(255,255,255,0.55);">
+        <input type="email" placeholder="Email" style="border-radius:1rem;border:1px solid rgba(0,0,0,0.18);background:#ffffff;padding:.875rem 1.25rem;font-size:.875rem;color:#0f1110;outline:none;transition:border-color .2s ease;font-family:'Inter',sans-serif;" style-focus="border-color:rgba(255,255,255,0.55);">
+        <input type="text" placeholder="City" style="border-radius:1rem;border:1px solid rgba(0,0,0,0.18);background:#ffffff;padding:.875rem 1.25rem;font-size:.875rem;color:#0f1110;outline:none;transition:border-color .2s ease;font-family:'Inter',sans-serif;" style-focus="border-color:rgba(255,255,255,0.55);">
+      </div>
+      <select style="width:100%;margin-top:1rem;border-radius:1rem;border:1px solid rgba(0,0,0,0.18);background:#ffffff;padding:.875rem 1.25rem;font-size:.875rem;color:#5f6563;outline:none;transition:border-color .2s ease;font-family:'Inter',sans-serif;appearance:none;" style-focus="border-color:rgba(255,255,255,0.55);">
+        <option style="color:#111;">Service needed</option>
+        <option style="color:#111;">Roofing</option>
+        <option style="color:#111;">Air Conditioning</option>
+        <option style="color:#111;">Landscaping</option>
+        <option style="color:#111;">Concrete</option>
+        <option style="color:#111;">Windows</option>
+        <option style="color:#111;">Covered Patios</option>
+      </select>
+      <textarea rows="3" placeholder="Tell us about your project (optional)" style="width:100%;margin-top:1rem;border-radius:1rem;border:1px solid rgba(0,0,0,0.18);background:#ffffff;padding:.875rem 1.25rem;font-size:.875rem;color:#0f1110;outline:none;transition:border-color .2s ease;resize:vertical;font-family:'Inter',sans-serif;" style-focus="border-color:rgba(255,255,255,0.55);"></textarea>
+      <button type="submit" style="width:100%;margin-top:1.25rem;border-radius:9999px;padding:.875rem;font-size:.8125rem;font-weight:500;color:#ffffff;background:#0f1110;border:none;cursor:pointer;transition:opacity .2s ease;" style-hover="opacity:.85;">Request My Free Estimate</button>
+      <p style="font-size:.75rem;color:#5f6563;text-align:center;margin:1rem 0 0;">We'll reach out within one business day. No spam, no selling your info.</p>
+    </form>
+    <p style="font-size:.875rem;color:#5f6563;margin-top:2rem;">Prefer to talk? Call or text <a href="tel:+10000000000" style="color:#0f1110;">(XXX) XXX-XXXX</a></p>
+  </div>
+</section>
+
+<footer style="border-top:1px solid rgba(0,0,0,0.10);">
+  <div style="max-width:80rem;margin:0 auto;padding:3.5rem 1.5rem;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:3rem;">
+      <div style="max-width:22rem;">
+        <div style="display:flex;align-items:center;gap:.6rem;white-space:nowrap;font-family:'Instrument Serif',serif;font-size:1.5rem;"></div>
+        <p style="font-size:.875rem;color:#5f6563;margin-top:.75rem;line-height:1.6;">Home improvement, handled. Serving Central Valley homeowners.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:3rem;">
+        <div style="display:flex;flex-direction:column;gap:.75rem;">
+          <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:#5f6563;margin-bottom:.25rem;">Services</div>
+          <a href="#services" style="font-size:.875rem;color:#5f6563;">Roofing</a>
+          <a href="#services" style="font-size:.875rem;color:#5f6563;">Air Conditioning</a>
+          <a href="#services" style="font-size:.875rem;color:#5f6563;">Landscaping</a>
+          <a href="#services" style="font-size:.875rem;color:#5f6563;">Concrete</a>
+          <a href="#services" style="font-size:.875rem;color:#5f6563;">Windows</a>
+          <a href="#services" style="font-size:.875rem;color:#5f6563;">Covered Patios</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.75rem;">
+          <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:#5f6563;margin-bottom:.25rem;">Service Areas</div>
+          <a href="#areas" style="font-size:.875rem;color:#5f6563;">Hanford</a>
+          <a href="#areas" style="font-size:.875rem;color:#5f6563;">Lemoore</a>
+          <a href="#areas" style="font-size:.875rem;color:#5f6563;">Visalia</a>
+          <a href="#areas" style="font-size:.875rem;color:#5f6563;">Fresno</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.75rem;">
+          <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:0.2em;color:#5f6563;margin-bottom:.25rem;">Contact</div>
+          <a href="tel:+10000000000" style="font-size:.875rem;color:#5f6563;">Phone</a>
+          <a href="mailto:hello@example.com" style="font-size:.875rem;color:#5f6563;">Email</a>
+          <a href="#estimate" style="font-size:.875rem;color:#5f6563;">Request an Estimate</a>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:4rem;padding-top:2rem;border-top:1px solid rgba(0,0,0,0.10);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.75rem;color:#5f6563;">
+      <span>© 2026. Licensed &amp; insured crew network. Free estimates. Financing available.</span>
+      <span>Privacy · Terms</span>
+    </div>
+  </div>
+</footer>
+</div>
+
+<div class="rail" style="position:fixed;right:1.25rem;top:50%;transform:translateY(-50%);z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:.85rem;transition:opacity .35s ease;opacity: {{ railOpacity }};pointer-events: {{ railPointer }};">
+  <sc-for list="{{ dots }}" as="d" hint-placeholder-count="9">
+    <a class="rail-item" href="{{ d.href }}" style="display:flex;align-items:center;gap:.55rem;text-decoration:none;">
+      <span class="rail-label" style="font-size:.5625rem;font-weight:700;text-transform:uppercase;letter-spacing:0.16em;white-space:nowrap;padding:.2rem .45rem;border-radius:.3rem;color: {{ d.labelInk }};background: {{ d.labelBg }};">{{ d.label }}</span>
+      <span class="rail-dot" style="display:block;border-radius:9999px;transition:width .3s ease,height .3s ease,background .3s ease,transform .2s ease;width: {{ d.size }};height: {{ d.size }};background: {{ d.bg }};"></span>
+    </a>
+  </sc-for>
+</div>
+
+<sc-if value="{{ showCookies }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;right:1.25rem;bottom:1.25rem;z-index:60;width:17rem;border-radius:1rem;padding:1.25rem;display:flex;flex-direction:column;gap:1rem;background:rgba(8,10,10,0.7);backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);box-shadow:inset 0 1px 1px rgba(255,255,255,0.18),0 18px 50px rgba(0,0,0,0.45);">
+    <p style="font-size:.6875rem;text-transform:uppercase;letter-spacing:0.2em;color:rgba(255,255,255,0.6);margin:0;">Cookies</p>
+    <p style="font-size:.8125rem;line-height:1.6;color:rgba(255,255,255,0.82);margin:-.5rem 0 0;">We use cookies to see which pages homeowners actually read. Nothing sold, nothing creepy.</p>
+    <div style="display:flex;gap:.5rem;">
+      <button onClick="{{ declineCookies }}" style="border-radius:9999px;padding:.55rem 1.1rem;font-size:.8125rem;color:rgba(255,255,255,0.8);background:transparent;border:1px solid rgba(255,255,255,0.28);cursor:pointer;transition:opacity .2s ease;" style-hover="opacity:.7;">Decline</button>
+      <button onClick="{{ acceptCookies }}" style="border-radius:9999px;padding:.55rem 1.25rem;font-size:.8125rem;font-weight:500;color:#0f1110;background:#ffffff;border:none;cursor:pointer;transition:transform .2s ease;" style-hover="transform:scale(1.03);">Accept</button>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ showLead }}" hint-placeholder-val="{{ false }}">
+  <div onClick="{{ closeLead }}" style="position:fixed;inset:0;z-index:70;background:rgba(0,0,0,0.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:1.5rem;">
+    <div onClick="{{ stopClick }}" style="width:100%;max-width:26rem;border-radius:1.25rem;padding:2rem;background:rgba(10,12,12,0.72);backdrop-filter:blur(26px) saturate(170%);-webkit-backdrop-filter:blur(26px) saturate(170%);box-shadow:inset 0 1px 1px rgba(255,255,255,0.2),0 30px 80px rgba(0,0,0,0.55);position:relative;">
+      <button onClick="{{ closeLead }}" aria-label="Close" style="position:absolute;top:1rem;right:1rem;width:2rem;height:2rem;border-radius:9999px;border:1px solid rgba(255,255,255,0.22);background:transparent;color:rgba(255,255,255,0.75);cursor:pointer;font-size:1rem;line-height:1;display:flex;align-items:center;justify-content:center;transition:opacity .2s ease;" style-hover="opacity:.65;">&times;</button>
+      <p style="font-size:.6875rem;text-transform:uppercase;letter-spacing:0.2em;color:rgba(255,255,255,0.6);margin:0;">Free Estimate</p>
+      <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:1.625rem;line-height:1.15;margin:.6rem 0 0;color:#fff;">Get a real quote from a vetted Valley crew.</h3>
+      <p style="font-size:.8125rem;line-height:1.6;color:rgba(255,255,255,0.7);margin:.75rem 0 0;">Leave your details and we'll reach out within one business day. No spam, no selling your info.</p>
+      <form onSubmit="{{ submitLead }}" style="display:flex;flex-direction:column;gap:.6rem;margin-top:1.5rem;">
+        <input type="text" placeholder="Name" style="border-radius:.85rem;border:1px solid rgba(255,255,255,0.25);background:rgba(255,255,255,0.04);padding:.8rem 1rem;font-size:.875rem;color:#fff;outline:none;font-family:'Inter',sans-serif;transition:border-color .2s ease;" style-focus="border-color:rgba(255,255,255,0.6);">
+        <input type="email" placeholder="Email address" style="border-radius:.85rem;border:1px solid rgba(255,255,255,0.25);background:rgba(255,255,255,0.04);padding:.8rem 1rem;font-size:.875rem;color:#fff;outline:none;font-family:'Inter',sans-serif;transition:border-color .2s ease;" style-focus="border-color:rgba(255,255,255,0.6);">
+        <input type="tel" placeholder="Phone number" style="border-radius:.85rem;border:1px solid rgba(255,255,255,0.25);background:rgba(255,255,255,0.04);padding:.8rem 1rem;font-size:.875rem;color:#fff;outline:none;font-family:'Inter',sans-serif;transition:border-color .2s ease;" style-focus="border-color:rgba(255,255,255,0.6);">
+        <button type="submit" style="margin-top:.5rem;border-radius:9999px;padding:.9rem;font-size:.875rem;font-weight:500;color:#0f1110;background:#ffffff;border:none;cursor:pointer;transition:transform .2s ease;" style-hover="transform:scale(1.02);">Request My Free Estimate</button>
+      </form>
+    </div>
+  </div>
+</sc-if>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false, open: null, stage: 0, pct: 0, fading: null, onLight: false, cookieChoice: null, leadOpen: false, leadSeen: true, activeId: 'top', railOn: false };
+  faqData = [
+    { q: "How much does an estimate cost?", a: "Nothing. Estimates are free and there's no obligation to book." },
+    { q: "How fast can someone come out?", a: "Most estimates are scheduled within 48 hours. Emergency roof and AC calls get moved to the front of the line." },
+    { q: "Are your contractors licensed and insured?", a: "Yes. We verify licensing and insurance before any crew joins the network, and we re-check it." },
+    { q: "Do you offer financing?", a: "Yes, we have payment options for larger projects like roofing, AC replacement, and full patio builds. We'll walk you through it on your estimate." },
+    { q: "What if something goes wrong after the job?", a: "You call us, not a contractor who's stopped answering. We stay on it until it's resolved." },
+    { q: "Do you handle permits?", a: "Where a project requires permits, your crew pulls them. You won't be filing paperwork with the county." },
+  ];
+  clips = [
+    { src: 'uploads/hf_20260812_192624_d81aa338-80fb-4f4e-8626-0e6ad7c557b5.mp4', title: 'Set the Foundation', weeks: 'Weeks 1 \u2013 4' },
+    { src: 'uploads/hf_20260812_193439_feb96577-293a-4c96-946d-0e29bc0dc92f.mp4', title: 'Framing', weeks: 'Weeks 4 \u2013 8' },
+    { src: 'uploads/hf_20260812_193858_d116a414-90bc-4bf7-8bfd-8bbe2d90ded5.mp4', title: 'The Finished Version', weeks: 'Weeks 8 \u2013 16' },
+  ];
+  rates = [1.4, 1.6, 1.4];
+  // One loop owns playback. No per-stage latch (that deadlocked), no
+  // visibility gate (unmeasurable inside a preview frame), and no React state
+  // per frame (that re-rendered the whole page several times a second).
+  readFlag(k) {
+    try { return localStorage.getItem(k); } catch (e) { return null; }
+  }
+  writeFlag(k, v) {
+    try { localStorage.setItem(k, v); } catch (e) {}
+  }
+  sections = [
+    { id: 'top', label: 'Top' },
+    { id: 'services', label: 'Services' },
+    { id: 'timeline', label: 'Timeline' },
+    { id: 'how', label: 'Process' },
+    { id: 'why', label: 'Why Us' },
+    { id: 'team', label: 'Team' },
+    { id: 'areas', label: 'Areas' },
+    { id: 'faq', label: 'FAQ' },
+    { id: 'estimate', label: 'Estimate' },
+  ];
+  showRail() {
+    if (!this.state.railOn) this.setState({ railOn: true });
+    clearTimeout(this.railTimer);
+    this.railTimer = setTimeout(() => this.setState({ railOn: false }), 2000);
+  }
+  initRail() {
+    // IntersectionObserver for the active section, as asked. It does not fire in
+    // every embedded frame, so the interval below re-derives it from rects too.
+    if (typeof IntersectionObserver !== 'undefined') {
+      this.sectionIO = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (en.isIntersecting && en.target.id !== this.state.activeId) {
+            this.setState({ activeId: en.target.id });
+          }
+        });
+      }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+      this.sections.forEach(sec => {
+        const el = document.getElementById(sec.id);
+        if (el) this.sectionIO.observe(el);
+      });
+    }
+    // rAF-throttled scroll handler purely for the fade-in
+    this.onScroll = () => {
+      if (this.rafPending) return;
+      this.rafPending = true;
+      requestAnimationFrame(() => { this.rafPending = false; this.showRail(); });
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+  }
+  syncRail() {
+    const mid = (window.innerHeight || 800) / 2;
+    let best = null, bestDist = Infinity;
+    let probe = null;
+    this.sections.forEach(sec => {
+      const el = document.getElementById(sec.id);
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      if (probe === null) probe = Math.round(r.top);
+      const dist = Math.abs(r.top + r.height / 2 - mid);
+      if (r.bottom > 0 && r.top < (window.innerHeight || 800) && dist < bestDist) {
+        bestDist = dist;
+        best = sec.id;
+      }
+    });
+    if (best && best !== this.state.activeId) this.setState({ activeId: best });
+    // host-driven scrolling doesn't always emit a window scroll event
+    if (probe !== null && this.lastProbe !== undefined && probe !== this.lastProbe) this.showRail();
+    this.lastProbe = probe;
+  }
+  initOverlays() {
+    this.setState({
+      cookieChoice: this.readFlag('build.cookies.v1'),
+      leadSeen: this.readFlag('build.lead.v1') === '1',
+    });
+    // nav ink + the scroll-triggered lead prompt, both read from live rects
+    this.chrome = setInterval(() => {
+      const light = document.querySelector('[data-light]');
+      if (light) {
+        const onLight = light.getBoundingClientRect().top <= 96;
+        if (onLight !== this.state.onLight) this.setState({ onLight: onLight });
+      }
+      this.syncRail();
+      if (!this.state.leadSeen && !this.state.leadOpen) {
+        const trigger = document.querySelector('[data-timeline]');
+        if (trigger && trigger.getBoundingClientRect().top < 200) this.setState({ leadOpen: true });
+      }
+    }, 250);
+  }
+  componentDidMount() {
+    this.initOverlays();
+    this.initRail();
+    this.lastAdvance = 0;
+    this.lastStage = this.state.stage || 0;
+    this.stageSince = Date.now();
+    this.tick = setInterval(() => this.pump(), 400);
+    // 8fps, and only when a value actually changes: a per-frame write forces a
+    // style recalc against the page's backdrop-filter glass and wedges the renderer.
+    this.barTick = setInterval(() => this.paintBars(), 125);
+    this.pump();
+  }
+  componentWillUnmount() {
+    clearInterval(this.chrome);
+    clearTimeout(this.railTimer);
+    if (this.sectionIO) this.sectionIO.disconnect();
+    window.removeEventListener('scroll', this.onScroll);
+    clearInterval(this.tick);
+    clearInterval(this.barTick);
+    clearTimeout(this.fadeTimer);
+  }
+  // The DC runtime calls this hook with prevProps only — prevState is always
+  // undefined, so the previous stage has to be tracked on the instance.
+  componentDidUpdate() {
+    const stage = this.state.stage || 0;
+    if (this.lastStage !== stage) {
+      const prev = this.lastStage;
+      this.lastStage = stage;
+      this.onStageChange(prev);
+    }
+  }
+  vid(i) { return document.querySelector('video[data-clip="' + i + '"]'); }
+  atEnd(v) { return v.ended || (v.duration ? v.currentTime >= v.duration - 0.08 : false); }
+  start(v) {
+    if (!v) return;
+    v.muted = true;
+    v.defaultMuted = true;
+    v.playbackRate = this.rates[Number(v.dataset.clip)] || 1.4;
+    // Rate-limited rather than latched off: re-issuing load() mid-fetch aborts
+    // it, but never re-issuing means a hung load has no way back.
+    if (v.readyState === 0 && Date.now() - (v._lastLoad || 0) > 6000) {
+      v._lastLoad = Date.now();
+      v.preload = 'auto';
+      try { v.load(); } catch (e) {}
+    }
+    const p = v.play();
+    if (p && p.catch) p.catch(() => {});
+  }
+  onStageChange(prev) {
+    const stage = this.state.stage || 0;
+    this.stageSince = Date.now();
+    clearTimeout(this.fadeTimer);
+    this.setState({ fading: prev });
+    this.fadeTimer = setTimeout(() => this.setState({ fading: null }), 850);
+    document.querySelectorAll('video[data-clip]').forEach(v => {
+      if (Number(v.dataset.clip) === stage) return;
+      v.pause();
+      try { v.currentTime = 0; } catch (e) {}
+    });
+    const v = this.vid(stage);
+    if (v) { try { v.currentTime = 0; } catch (e) {} this.start(v); }
+  }
+  next() {
+    // time-based guard, not a persistent latch: cannot wedge
+    if (Date.now() - this.lastAdvance < 500) return;
+    this.lastAdvance = Date.now();
+    this.setState(st => ({ stage: ((st.stage || 0) + 1) % 3 }));
+  }
+  pump() {
+    const stage = this.state.stage || 0;
+    const v = this.vid(stage);
+    if (!v || v.seeking) return;
+    // Without metadata there is no duration to compare against; waiting here
+    // stops the stall branch from racing through stages that never rendered.
+    if (v.readyState < 1 || !isFinite(v.duration)) {
+      const waiting = Date.now() - (this.stageSince || 0);
+      // start() is called regardless of paused state: a clip can sit "playing"
+      // at 0.00 with no metadata, which is exactly the wedge we must escape.
+      if (waiting > 5000) this.start(v);
+      if (waiting > 14000) { this.stageSince = Date.now(); this.next(); }
+      this.markTime(v, stage);
+      return;
+    }
+    if (this.atEnd(v)) { this.next(); return; }
+    if (v.paused) { this.start(v); this.markTime(v, stage); return; }
+    // Stall detector: a clip can report playing while its time never advances
+    // (the browser suspends decoding). Nudge it, then give up and move on so
+    // the sequence can never dead-end on one clip.
+    const now = Date.now();
+    if (this.stallStage !== stage || this.stallTime !== v.currentTime) {
+      this.markTime(v, stage);
+      return;
+    }
+    const stuckFor = now - this.stallAt;
+    if (stuckFor > 1800 && stuckFor < 4000) {
+      v.pause();
+      this.start(v);
+    } else if (stuckFor >= 4000) {
+      this.markTime(v, stage);
+      this.next();
+    }
+  }
+  markTime(v, stage) {
+    this.stallStage = stage;
+    this.stallTime = v.currentTime;
+    this.stallAt = Date.now();
+  }
+  jump(i) {
+    this.lastAdvance = Date.now();
+    if (i === (this.state.stage || 0)) {
+      const v = this.vid(i);
+      if (v) { try { v.currentTime = 0; } catch (e) {} this.start(v); }
+      return;
+    }
+    this.setState({ stage: i });
+  }
+  paintBars() {
+    const stage = this.state.stage || 0;
+    const v = this.vid(stage);
+    const pct = v && v.duration ? Math.min(100, (v.currentTime / v.duration) * 100) : 0;
+    for (let i = 0; i < 3; i++) {
+      const f = document.querySelector('[data-fill="' + i + '"]');
+      if (!f) continue;
+      const w = i < stage ? '100%' : i > stage ? '0%' : Math.round(Math.max(2, pct)) + '%';
+      if (f.style.width !== w) f.style.width = w;
+    }
+  }
+  // Outgoing clip stays on top and fades out; the incoming clip sits at full
+  // opacity underneath, so a playing clip is never opacity:0 (Chrome suspends
+  // invisible video-only media).
+  opFor(i, stage) {
+    const fading = this.state.fading;
+    return (fading != null && i === fading && i !== stage) ? 0 : 1;
+  }
+  zFor(i, stage) {
+    const fading = this.state.fading;
+    if (fading != null && i === fading && i !== stage) return 3;
+    return i === stage ? 2 : 1;
+  }
+  renderVals() {
+    const stage = this.state.stage || 0;
+    const clip = this.clips[stage];
+    return {
+      stageTitle: clip.title,
+      stageWeeks: clip.weeks,
+      op0: this.opFor(0, stage),
+      op1: this.opFor(1, stage),
+      op2: this.opFor(2, stage),
+      z0: this.zFor(0, stage),
+      z1: this.zFor(1, stage),
+      z2: this.zFor(2, stage),
+      go0: () => this.jump(0),
+      go1: () => this.jump(1),
+      go2: () => this.jump(2),
+      nextStage: () => this.next(),
+      navInk: this.state.onLight ? '#0f1110' : 'rgba(255,255,255,1)',
+      navShadow: this.state.onLight ? 'none' : '0 1px 8px rgba(0,0,0,0.55)',
+      headerBg: this.state.onLight ? 'rgba(255,255,255,0.78)' : 'rgba(255,255,255,0)',
+      navCtaBg: this.state.onLight ? '#0f1110' : 'transparent',
+      navCtaInk: this.state.onLight ? '#ffffff' : '#ffffff',
+      railOpacity: this.state.railOn ? 1 : 0,
+      railPointer: this.state.railOn ? 'auto' : 'none',
+      dots: this.sections.map(sec => {
+        const active = sec.id === this.state.activeId;
+        const light = this.state.onLight;
+        return {
+          href: '#' + sec.id,
+          label: sec.label,
+          size: active ? '10px' : '6px',
+          bg: active ? '#F2643F' : (light ? 'rgba(0,0,0,0.22)' : 'rgba(255,255,255,0.35)'),
+          labelInk: light ? '#ffffff' : '#0f1110',
+          labelBg: light ? 'rgba(15,17,16,0.88)' : 'rgba(255,255,255,0.9)',
+        };
+      }),
+      showCookies: !this.state.cookieChoice,
+      acceptCookies: () => { this.writeFlag('build.cookies.v1', 'accepted'); this.setState({ cookieChoice: 'accepted' }); },
+      declineCookies: () => { this.writeFlag('build.cookies.v1', 'declined'); this.setState({ cookieChoice: 'declined' }); },
+      showLead: this.state.leadOpen,
+      closeLead: () => { this.writeFlag('build.lead.v1', '1'); this.setState({ leadOpen: false, leadSeen: true }); },
+      stopClick: (e) => e.stopPropagation(),
+      submitLead: (e) => {
+        e.preventDefault();
+        this.writeFlag('build.lead.v1', '1');
+        this.setState({ leadOpen: false, leadSeen: true });
+      },
+      menuOpen: this.state.menuOpen,
+      toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      noSubmit: (e) => e.preventDefault(),
+      faqs: this.faqData.map((f, i) => ({
+        q: f.q,
+        a: f.a,
+        isOpen: this.state.open === i,
+        rot: this.state.open === i ? 'rotate(180deg)' : 'rotate(0deg)',
+        toggle: () => this.setState(s => ({ open: s.open === i ? null : i })),
+      })),
+    };
+  }
+}
+</script>
+</body>
+</html>

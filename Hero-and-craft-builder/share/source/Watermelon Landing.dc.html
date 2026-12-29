@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Barlow:wght@300;400;500;600&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+<script src="_ds/design-system-b7a390d0-53b9-443e-8519-30b5a2648921/_ds_bundle.js"></script>
+<script src="popsicle-frames.js"></script>
+<script src="popsicle-spin.js"></script>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#000}
+body{font-family:'Barlow',sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+a{color:#fff;text-decoration:none}
+a:hover{color:rgba(255,255,255,0.65)}
+@keyframes dcBlurUp{from{filter:blur(10px);opacity:0;transform:translateY(20px)}to{filter:blur(0px);opacity:1;transform:translateY(0)}}
+@keyframes dcWord{0%{filter:blur(10px);opacity:0;transform:translateY(50px)}50%{filter:blur(5px);opacity:0.5;transform:translateY(-5px)}100%{filter:blur(0px);opacity:1;transform:translateY(0)}}
+</style>
+</helmet>
+
+<div style="width:100%;background:#000;color:#fff;font-family:'Barlow',sans-serif;overflow-x:hidden">
+
+<section id="hero" data-screen-label="Hero" style="position:relative;min-height:100vh;display:flex;flex-direction:column;background:#000;overflow:hidden">
+  <div style="position:absolute;inset:0;z-index:0;background-image:url('assets/hero-sky.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+  <sc-if value="{{ hasHeroVideo }}" hint-placeholder-val="{{ false }}">
+    <video src="{{ heroVideoUrl }}" ref="{{ heroRef }}" autoPlay="{{ true }}" muted="{{ true }}" playsInline="{{ true }}" preload="auto" style="position:absolute;left:50%;top:0;transform:translateX(-50%);width:120%;height:120%;object-fit:cover;object-position:top;z-index:1;opacity:0;pointer-events:none"></video>
+  </sc-if>
+
+  <nav style="position:fixed;top:16px;left:0;right:0;z-index:50;display:grid;grid-template-columns:auto 1fr auto;column-gap:24px;align-items:center;padding:0 64px">
+    <div style="height:48px;padding:0 22px;justify-self:start;border-radius:9999px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:20px;letter-spacing:-0.5px;line-height:1;color:#fff;background:rgba(255,255,255,0.01);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">build.withJad</div>
+
+    <div style="display:flex;align-items:center;gap:2px;padding:6px;justify-self:center;border-radius:9999px;background:rgba(255,255,255,0.01);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">
+      <a href="#hero" style="padding:8px 12px;font-size:14px;font-weight:500;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif">Home</a>
+      <a href="#craft" style="padding:8px 12px;font-size:14px;font-weight:500;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif">Flavours</a>
+      <a href="#craft" style="padding:8px 12px;font-size:14px;font-weight:500;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif">Our Story</a>
+      <a href="#stockists" style="padding:8px 12px;font-size:14px;font-weight:500;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif">Stockists</a>
+      <a href="#craft" style="padding:8px 12px;font-size:14px;font-weight:500;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif">Wholesale</a>
+      <a href="#hero" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:#fff;color:#000;border-radius:9999px;padding:8px 16px;font-size:14px;font-weight:500;font-family:'Barlow',sans-serif;margin-left:6px">Order Now<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M7 7h10v10"></path></svg></a>
+    </div>
+
+    <div style="width:48px;height:48px;justify-self:end"></div>
+  </nav>
+
+  <x-import component-from-global-scope="popsicle-spin" mode="fixed" size="min(56vh,calc(66vw * 2.12))" bottom="14vh" stop-before="#craft-cards" gap="32" hint-size="1px,1px"></x-import>
+
+  <div style="position:relative;z-index:10;display:flex;flex-direction:column;flex:1;min-height:0">
+    <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:88px 16px 0;text-align:center">
+
+      <p ref="{{ headlineRef }}" style="display:flex;flex-wrap:wrap;justify-content:center;row-gap:0.02em;margin:8px 0 0;max-width:46rem;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:clamp(3.5rem,6.4vw,5.75rem);line-height:0.95;letter-spacing:-1px;color:#fff">
+        <span style="display:inline-block;margin-right:0.28em;animation:dcWord 0.7s ease-out 0s both">Real</span>
+        <span style="display:inline-block;margin-right:0.28em;animation:dcWord 0.7s ease-out 0.1s both">Watermelon</span>
+        <span style="display:inline-block;margin-right:0.28em;animation:dcWord 0.7s ease-out 0.2s both">Nothing</span>
+        <span style="display:inline-block;margin-right:0.28em;animation:dcWord 0.7s ease-out 0.3s both">Else</span>
+      </p>
+
+    </div>
+
+    <div id="hero-cards" style="display:flex;flex-wrap:wrap;align-items:stretch;justify-content:space-between;gap:24px;padding:0 64px 40px">
+    <div style="flex:0 1 340px;border-radius:1.25rem;padding:18px;display:flex;flex-direction:column;background:rgba(0,0,0,0.22);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px">
+        <div style="width:38px;height:38px;border-radius:0.7rem;display:flex;align-items:center;justify-content:center;flex:none;background:rgba(255,255,255,0.01);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:70%">
+          <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">Cold Pressed</span>
+          <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">No Concentrate</span>
+          <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">Peak Season</span>
+          <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">Whole Fruit</span>
+        </div>
+      </div>
+      <div style="margin-top:18px">
+        <h3 style="font-family:'Instrument Serif',serif;font-style:italic;color:#fff;font-size:clamp(1.5rem,1.8vw,1.75rem);letter-spacing:-0.5px;line-height:1;margin:0;font-weight:400">Real Watermelon</h3>
+        <p style="margin:8px 0 0;font-size:13px;color:rgba(255,255,255,0.92);font-family:'Barlow',sans-serif;font-weight:300;line-height:1.35;max-width:34ch">We press whole watermelon at peak ripeness and use the juice within days. No concentrate, no flavouring, no colour — the pink is the fruit.</p>
+      </div>
+    </div>
+    <div style="flex:0 1 340px;border-radius:1.25rem;padding:18px;display:flex;flex-direction:column;background:rgba(0,0,0,0.22);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px">
+        <div style="width:38px;height:38px;border-radius:0.7rem;display:flex;align-items:center;justify-content:center;flex:none;background:rgba(255,255,255,0.01);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m10 20-1.25-2.5L6 18"></path><path d="M10 4 8.75 6.5 6 6"></path><path d="m14 20 1.25-2.5L18 18"></path><path d="m14 4 1.25 2.5L18 6"></path><path d="m17 21-3-6h-4"></path><path d="m17 3-3 6 1.5 3"></path><path d="M2 12h6.5L10 9"></path><path d="m20 10-1.5 2 1.5 2"></path><path d="M22 12h-6.5L14 15"></path><path d="m4 10 1.5 2L4 14"></path><path d="m7 21 3-6-1.5-3"></path><path d="m7 3 3 6h4"></path></svg>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:70%">
+          <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">No Gums</span>
+          <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">No Stabilisers</span>
+          <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">Slow Churn</span>
+          <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">Real Sugar</span>
+        </div>
+      </div>
+      <div style="margin-top:18px">
+        <h3 style="font-family:'Instrument Serif',serif;font-style:italic;color:#fff;font-size:clamp(1.5rem,1.8vw,1.75rem);letter-spacing:-0.5px;line-height:1;margin:0;font-weight:400">Clean Freeze</h3>
+        <p style="margin:8px 0 0;font-size:13px;color:rgba(255,255,255,0.92);font-family:'Barlow',sans-serif;font-weight:300;line-height:1.35;max-width:34ch">Slow-churned and flash-frozen with five ingredients and nothing to hold it together but technique. It melts like fruit because that's mostly what it is.</p>
+      </div>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="craft" data-screen-label="Craft" style="position:relative;min-height:100vh;background:#000">
+  <img src="assets/cloud-seam.png" alt="" style="position:absolute;left:50%;top:0;transform:translate(-50%,-54%);width:128%;max-width:none;height:auto;z-index:5;pointer-events:none;user-select:none">
+  <div style="position:absolute;inset:0;z-index:0;background-image:url('assets/craft-meadow.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+  <sc-if value="{{ hasCraftVideo }}" hint-placeholder-val="{{ false }}">
+    <video src="{{ craftVideoUrl }}" ref="{{ craftRef }}" autoPlay="{{ true }}" muted="{{ true }}" playsInline="{{ true }}" preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;opacity:0;pointer-events:none"></video>
+  </sc-if>
+
+  <div style="position:relative;z-index:10;padding:96px 80px 40px;display:flex;flex-direction:column;min-height:100vh">
+    <div id="craft-cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:auto">
+
+      <div style="border-radius:1.25rem;padding:18px;display:flex;flex-direction:column;background:rgba(0,0,0,0.22);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px">
+          <div style="width:38px;height:38px;border-radius:0.7rem;display:flex;align-items:center;justify-content:center;flex:none;background:rgba(255,255,255,0.01);background-blend-mode:luminosity;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11"></path><path d="M17 7A5 5 0 0 0 7 7"></path><path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4"></path></svg>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:70%">
+            <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">Churned Weekly</span>
+            <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">Limited Drops</span>
+            <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">Never Stockpiled</span>
+            <span style="border-radius:9999px;padding:4px 12px;font-size:11px;color:rgba(255,255,255,0.9);font-family:'Barlow',sans-serif;white-space:nowrap;background:rgba(255,255,255,0.01);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 1px 1px rgba(255,255,255,0.1);position:relative;overflow:hidden" style-before="content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(180deg,rgba(255,255,255,0.45) 0%,rgba(255,255,255,0.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,0.15) 80%,rgba(255,255,255,0.45) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none">Hand Packed</span>
+          </div>
+        </div>
+        <div style="margin-top:18px">
+          <h3 style="font-family:'Instrument Serif',serif;font-style:italic;color:#fff;font-size:clamp(1.5rem,1.8vw,1.75rem);letter-spacing:-0.5px;line-height:1;margin:0;font-weight:400">Small Batch</h3>
+          <p style="margin:8px 0 0;font-size:13px;color:rgba(255,255,255,0.92);font-family:'Barlow',sans-serif;font-weight:300;line-height:1.35;max-width:34ch">Churned in batches small enough to taste every one. What we make each week is what there is; when a drop sells out, we wait for the next fruit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;heroVideoUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Video sources&quot;},&quot;craftVideoUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Video sources&quot;},&quot;crossfadeMs&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:500,&quot;min&quot;:100,&quot;max&quot;:2000,&quot;step&quot;:50,&quot;unit&quot;:&quot;ms&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Crossfade&quot;},&quot;fadeOutLead&quot;:{&quot;editor&quot;:&quot;float&quot;,&quot;default&quot;:0.55,&quot;min&quot;:0.1,&quot;max&quot;:3,&quot;step&quot;:0.05,&quot;unit&quot;:&quot;s&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Crossfade&quot;}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.heroRef = React.createRef();
+    this.craftRef = React.createRef();
+    this.cleanups = [];
+    this.headlineRef = React.createRef();
+    this.scrollRaf = null;
+  }
+
+  componentDidMount() { this.attachAll(); this.attachScroll(); }
+
+  // Headline slides left + fades as the hero scrolls away.
+  attachScroll() {
+    const apply = () => {
+      this.scrollRaf = null;
+      const el = this.headlineRef.current;
+      if (!el) return;
+      const doc = document.documentElement;
+      const top = Math.max(window.scrollY || 0, doc.scrollTop || 0, this.lastScrollTop || 0);
+      const span = Math.max(1, window.innerHeight * 0.32);
+      const p = Math.min(1, Math.max(0, top / span));
+      const letters = this.splitLetters();
+      if (!letters.length) {
+        el.style.transform = 'translateX(' + (-p * window.innerWidth * 0.9) + 'px)';
+        el.style.opacity = String(Math.max(0, 1 - p * 1.3));
+        return;
+      }
+      const maxLead = 0.5, n = letters.length, travel = window.innerWidth * 1.05;
+      for (let i = 0; i < n; i++) {
+        const lead = n > 1 ? maxLead * (i / (n - 1)) : 0;
+        const q = Math.min(1, Math.max(0, (p - lead) / (1 - maxLead)));
+        const e = Math.pow(q, 0.7);
+        const s = letters[i].style;
+        s.transform = 'translateX(' + (-e * travel) + 'px)';
+        s.opacity = String(Math.max(0, 1 - q * 1.35));
+        s.filter = q > 0 ? 'blur(' + (q * 6) + 'px)' : 'none';
+      }
+      el.style.willChange = p > 0 && p < 1 ? 'transform' : 'auto';
+    };
+    this.onScroll = e => {
+      if (e && e.target && e.target !== document && e.target.scrollTop != null) {
+        this.lastScrollTop = e.target.scrollTop;
+      } else {
+        this.lastScrollTop = 0;
+      }
+      if (this.scrollRaf == null) this.scrollRaf = requestAnimationFrame(apply);
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    document.addEventListener('scroll', this.onScroll, { passive: true, capture: true });
+    window.addEventListener('resize', this.onScroll, { passive: true });
+    apply();
+  }
+
+  // Wrap each character of every headline word in its own inline-block span
+  // so the exit can stagger letter by letter. Re-splits if the copy is edited.
+  splitLetters() {
+    const root = this.headlineRef.current;
+    if (!root) return [];
+    const words = Array.prototype.slice.call(root.children);
+    let letters = [];
+    words.forEach(word => {
+      const needsSplit = word.getAttribute('data-split') === null || word.children.length === 0;
+      if (needsSplit) {
+        const raw = word.textContent;
+        word.setAttribute('data-split', raw);
+        word.textContent = '';
+        for (const ch of raw) {
+          const s = document.createElement('span');
+          s.textContent = ch;
+          s.style.display = 'inline-block';
+          s.style.whiteSpace = 'pre';
+          word.appendChild(s);
+        }
+      }
+      letters = letters.concat(Array.prototype.slice.call(word.children));
+    });
+    return letters;
+  }
+
+  detachScroll() {
+    if (this.scrollRaf != null) cancelAnimationFrame(this.scrollRaf);
+    if (!this.onScroll) return;
+    window.removeEventListener('scroll', this.onScroll);
+    document.removeEventListener('scroll', this.onScroll, true);
+    window.removeEventListener('resize', this.onScroll);
+  }
+
+  componentDidUpdate(prev) {
+    if (prev.heroVideoUrl !== this.props.heroVideoUrl ||
+        prev.craftVideoUrl !== this.props.craftVideoUrl ||
+        prev.crossfadeMs !== this.props.crossfadeMs ||
+        prev.fadeOutLead !== this.props.fadeOutLead) {
+      this.detachAll();
+      this.attachAll();
+    }
+  }
+
+  componentWillUnmount() { this.detachAll(); this.detachScroll(); }
+
+  attachAll() {
+    [this.heroRef.current, this.craftRef.current].forEach(v => {
+      const c = this.attach(v);
+      if (c) this.cleanups.push(c);
+    });
+  }
+
+  detachAll() {
+    this.cleanups.forEach(fn => fn());
+    this.cleanups = [];
+  }
+
+  // Custom rAF crossfade: no CSS transitions, manual loop via `ended`.
+  attach(video) {
+    if (!video) return null;
+    const FADE_MS = Number(this.props.crossfadeMs) || 500;
+    const LEAD = Number(this.props.fadeOutLead) || 0.55;
+    let raf = null, timer = null, fadingOut = false;
+
+    video.muted = true;
+    video.loop = false;
+    video.style.opacity = '0';
+
+    const fadeTo = (target, duration) => {
+      if (raf) cancelAnimationFrame(raf);
+      const start = parseFloat(video.style.opacity || '0') || 0;
+      const t0 = performance.now();
+      const step = now => {
+        const p = duration > 0 ? Math.min(1, (now - t0) / duration) : 1;
+        video.style.opacity = String(start + (target - start) * p);
+        raf = p < 1 ? requestAnimationFrame(step) : null;
+      };
+      raf = requestAnimationFrame(step);
+    };
+
+    const play = () => {
+      const pr = video.play();
+      if (pr && pr.catch) pr.catch(() => {});
+    };
+
+    const onLoaded = () => { video.style.opacity = '0'; play(); fadeTo(1, FADE_MS); };
+
+    const onTime = () => {
+      const d = video.duration;
+      if (fadingOut || !d || !isFinite(d)) return;
+      const left = d - video.currentTime;
+      if (left <= LEAD && left > 0) { fadingOut = true; fadeTo(0, FADE_MS); }
+    };
+
+    const onEnded = () => {
+      video.style.opacity = '0';
+      timer = setTimeout(() => {
+        video.currentTime = 0;
+        play();
+        fadingOut = false;
+        fadeTo(1, FADE_MS);
+      }, 100);
+    };
+
+    video.addEventListener('loadeddata', onLoaded);
+    video.addEventListener('timeupdate', onTime);
+    video.addEventListener('ended', onEnded);
+    if (video.readyState >= 2) onLoaded();
+
+    return () => {
+      if (raf) cancelAnimationFrame(raf);
+      if (timer) clearTimeout(timer);
+      video.removeEventListener('loadeddata', onLoaded);
+      video.removeEventListener('timeupdate', onTime);
+      video.removeEventListener('ended', onEnded);
+    };
+  }
+
+  renderVals() {
+    const hero = String(this.props.heroVideoUrl || '').trim();
+    const craft = String(this.props.craftVideoUrl || '').trim();
+    return {
+      heroVideoUrl: hero,
+      craftVideoUrl: craft,
+      hasHeroVideo: !!hero,
+      hasCraftVideo: !!craft,
+      headlineRef: this.headlineRef,
+      heroRef: this.heroRef,
+      craftRef: this.craftRef
+    };
+  }
+}
+</script>
+</body>
+</html>

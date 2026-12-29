@@ -1,0 +1,109 @@
+══════════════════════════════════════════════════════════════════════
+  COPY EVERYTHING BELOW THIS LINE INTO YOUR CLAUDE CODE TERMINAL
+══════════════════════════════════════════════════════════════════════
+
+You are running the Carousel Generator Kit, already installed in this project
+(a `.claude/skills/carousel/` skill and a `carousel/` folder). Do EVERYTHING for me.
+I should only answer a few questions and approve once.
+
+────────────────────────────────────────────────
+STEP 1 — LEARN THE SYSTEM
+Read `.claude/skills/carousel/SKILL.md` and every file in `carousel/knowledge/`:
+00-how-to-run, glass-and-brand, structure, hooks, ctas, backgrounds,
+data-and-screenshots, new-style-from-a-sheet, mascots. Follow them.
+
+────────────────────────────────────────────────
+STEP 2 — CHECK THE SETUP, DON'T ASSUME IT
+Verify Playwright and its Chromium are installed:
+
+    python3 -c "import playwright; print('playwright ok')"
+    ls ~/Library/Caches/ms-playwright 2>/dev/null || ls ~/.cache/ms-playwright 2>/dev/null
+
+If either is missing, tell me to run:
+
+    pip install playwright requests python-dotenv
+    playwright install chromium
+
+NO API KEY IS NEEDED. Backgrounds are painted locally on this machine. Do NOT ask me
+for a kie.ai key, do NOT call any image MCP, and do NOT use any paid image API unless
+I explicitly ask for the photographic path later.
+
+────────────────────────────────────────────────
+STEP 3 — ASK ME WHICH STYLE, AND WAIT
+
+Show me the three styles that ship with the kit:
+  • Midnight Bioluminescent  — void black, glass panels, backgrounds painted in code
+  • Archival Swiss Poster    — bone paper, red block, big clipped headline, real photos
+  • Celestial Surrealist     — bright sky, columns, collage layers, real photos
+
+Then ask me, and WAIT for my answer:
+
+  "Use one of the three bundled styles, or do you have your own style-sheet image?
+   If you have one, drop it anywhere and give me the file path."
+
+▸ IF I GIVE YOU A STYLE SHEET:
+  Follow `carousel/knowledge/new-style-from-a-sheet.md` exactly, all eight steps.
+  In short: read the sheet as a spec and pull out the palette hexes, the absolute rules
+  ("X is never type", "all type is Y"), the type treatment, the slide anatomy and the
+  system notes; write them to `carousel/knowledge/style-<name>.md`; decide whether the
+  backgrounds should be painted procedurally or be real photographs (one DIFFERENT
+  photograph per slide — never seven versions of one scene); build
+  `carousel/scripts/template-<name>.html` keeping every placeholder; add a validated
+  chart theme to `carousel_charts.py`; then TEST-RENDER every content type, LOOK at each
+  PNG, and fix what you see before showing me anything.
+  Copy my sheet to `carousel/assets/styles/<name>.png`.
+  Tell me plainly what the sheet's rules were and how you enforced them.
+
+▸ IF I PICK A BUNDLED STYLE:
+  Set the plan's `template` and `theme` to that style and carry on.
+
+────────────────────────────────────────────────
+STEP 4 — ASK ME THESE FOUR QUESTIONS, THEN WAIT
+  1. What's the topic? (one line) — or paste your full script if you have one.
+  2. Should you research and fact-check it yourself, or will I give you the facts?
+  3. How many slides? (5–7)
+  4. What's my @handle, and the footer line?
+
+────────────────────────────────────────────────
+STEP 5 — RESEARCH (if I asked you to)
+Find the numbers at their PRIMARY source — the filing, the dataset, the CSV, the
+official release — not a news summary of it. If a figure is calculated rather than
+reported, label it as derived on the slide. Capture any real chart or page you cite with
+`carousel/scripts/capture.py` and credit it ("via …"). If a figure looks stale, check
+whether a newer period exists before you use it.
+
+────────────────────────────────────────────────
+STEP 6 — SHOW ME THE PLAN AND WAIT
+Write the full copy (hook → body → CTA) and show me every slide's text plus which
+visual goes where. Do not build until I say go.
+
+────────────────────────────────────────────────
+STEP 7 — BUILD IT
+    python3 carousel/scripts/carousel_run.py init "<topic>"
+    …fill in plan.json…
+    python3 carousel/scripts/carousel_run.py build <run>
+
+Then LOOK at every exported PNG yourself and fix anything broken — overlapping panels,
+clipped labels, unreadable type — before showing me. Then show me the finished
+1080×1350 images from `carousel/output/`.
+
+────────────────────────────────────────────────
+STEP 8 — OPTIONAL, ASK ME FIRST
+Offer to build a showcase page (a single HTML file opened in Chrome) with the carousel,
+the data table, the sources and the style system — good for filming or sharing.
+
+════════════════════════════════════════════════
+RULES YOU MUST FOLLOW
+- Titles are ALWAYS code-rendered by the template — never AI-generated text.
+- ONE style sheet per carousel. Never mix two styles in one set.
+- Obey the sheet's own colour rules absolutely (what may be type, what may only be
+  structure, what is reserved).
+- Every slide's middle must carry something real — a chart, a stat, a screenshot.
+- Verify every number before it goes on a slide. Never invent one. Cite the source ON
+  the slide.
+- Only use images you have the right to use. Freely-licensed or public-domain only,
+  credited. No film stills, posters, or copyrighted photographs.
+- Each slide gets its OWN background image. Never repeat one across slides.
+- Nothing paid, ever, unless I explicitly ask for it.
+- LOOK at what you rendered before telling me it's done.
+════════════════════════════════════════════════

@@ -1,0 +1,314 @@
+[
+  {
+    "archive": "amethyst-skill.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "animated-story-kit.zip",
+    "status": "staged",
+    "folder": "animated-story-kit"
+  },
+  {
+    "archive": "Arcade-Motion-Graphics-Skill.zip",
+    "status": "staged",
+    "folder": "Arcade-Motion-Graphics-Skill"
+  },
+  {
+    "archive": "Canvas.zip",
+    "status": "staged",
+    "folder": "Canvas"
+  },
+  {
+    "archive": "Carousel-Generator-Kit (1).zip",
+    "status": "staged",
+    "folder": "Carousel-Generator-Kit"
+  },
+  {
+    "archive": "Carousel-Generator-Kit (2).zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "Carousel-Generator-Kit 0$ (1).zip",
+    "status": "staged",
+    "folder": "Carousel-Generator-Kit-0-"
+  },
+  {
+    "archive": "Carousel-Generator-Kit 0$ (2).zip",
+    "status": "duplicate",
+    "of": "Carousel-Generator-Kit 0$ (1).zip"
+  },
+  {
+    "archive": "Carousel-Generator-Kit 0$.zip",
+    "status": "duplicate",
+    "of": "Carousel-Generator-Kit 0$ (1).zip"
+  },
+  {
+    "archive": "Carousel-Generator-Kit.zip",
+    "status": "duplicate",
+    "of": "Carousel-Generator-Kit (1).zip"
+  },
+  {
+    "archive": "Carousel-Kit (1).zip",
+    "status": "staged",
+    "folder": "Carousel-Kit"
+  },
+  {
+    "archive": "Carousel-Kit (4).zip",
+    "status": "duplicate",
+    "of": "Carousel-Kit (1).zip"
+  },
+  {
+    "archive": "Carousel-Kit.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "carousel-studio.zip",
+    "status": "staged",
+    "folder": "carousel-studio"
+  },
+  {
+    "archive": "carousels-on-steroids-skill.zip",
+    "status": "staged",
+    "folder": "carousels-on-steroids-skill"
+  },
+  {
+    "archive": "claude-video-effects-main.zip",
+    "status": "staged",
+    "folder": "claude-video-effects-main"
+  },
+  {
+    "archive": "Complete landing page built.zip",
+    "status": "staged",
+    "folder": "Complete-landing-page-built"
+  },
+  {
+    "archive": "Content-Machine.zip",
+    "status": "staged",
+    "folder": "Content-Machine"
+  },
+  {
+    "archive": "cortex-skill.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "status": "staged",
+    "folder": "Documentary-Depth"
+  },
+  {
+    "archive": "Documentary-Depth.zip",
+    "status": "duplicate",
+    "of": "Documentary-Depth (1).zip"
+  },
+  {
+    "archive": "drama-autopilot.zip",
+    "status": "staged",
+    "folder": "drama-autopilot"
+  },
+  {
+    "archive": "earshot-main.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "eclipse-skill.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "eyeshine-skill.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "status": "staged",
+    "folder": "faceless-videos-skill-v2"
+  },
+  {
+    "archive": "faceless-videos-skill-v2.zip",
+    "status": "duplicate",
+    "of": "faceless-videos-skill-v2 (1).zip"
+  },
+  {
+    "archive": "faceless-videos-skill.zip",
+    "status": "staged",
+    "folder": "faceless-videos-skill"
+  },
+  {
+    "archive": "faster-whisper-master.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "final-phase-lite-main.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "graphite-skill.zip",
+    "status": "already published"
+  },
+  {
+    "archive": "gym-edits-skill.zip",
+    "status": "already published"
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "Hero and craft builder.zip",
+    "status": "staged",
+    "folder": "Hero-and-craft-builder"
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "lightbox-skill.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "live-carousel-skill.zip",
+    "status": "staged",
+    "folder": "live-carousel-skill"
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "status": "staged",
+    "folder": "motion-carousels-skill"
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "status": "staged",
+    "folder": "Motion-Graphics-V3-Skill"
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill.zip",
+    "status": "duplicate",
+    "of": "Motion-Graphics-V3-Skill (1).zip"
+  },
+  {
+    "archive": "motion-studio-skill.zip",
+    "status": "staged",
+    "folder": "motion-studio-skill"
+  },
+  {
+    "archive": "NextPhase-Carousel-Styles.zip",
+    "status": "staged",
+    "folder": "NextPhase-Carousel-Styles"
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "status": "staged",
+    "folder": "NextPhase-EditorV1"
+  },
+  {
+    "archive": "NextPhase-EditorV2.zip",
+    "status": "staged",
+    "folder": "NextPhase-EditorV2"
+  },
+  {
+    "archive": "NextPhase-EditorV3.zip",
+    "status": "staged",
+    "folder": "NextPhase-EditorV3"
+  },
+  {
+    "archive": "NextPhase-Persa-Shorts.zip",
+    "status": "staged",
+    "folder": "NextPhase-Persa-Shorts"
+  },
+  {
+    "archive": "NextPhase-Screenshare-LongForm.zip",
+    "status": "staged",
+    "folder": "NextPhase-Screenshare-LongForm"
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "status": "staged",
+    "folder": "NextPhase-Skill-Pack"
+  },
+  {
+    "archive": "NextPhase-Skill-Pack.zip",
+    "status": "duplicate",
+    "of": "NextPhase-Skill-Pack (1).zip"
+  },
+  {
+    "archive": "niche-content-engine.zip",
+    "status": "staged",
+    "folder": "niche-content-engine"
+  },
+  {
+    "archive": "niche-machine-skill.zip",
+    "status": "staged",
+    "folder": "niche-machine-skill"
+  },
+  {
+    "archive": "niche-machine.zip",
+    "status": "staged",
+    "folder": "niche-machine"
+  },
+  {
+    "archive": "one-prompt-music-video-skill.zip",
+    "status": "staged",
+    "folder": "one-prompt-music-video-skill"
+  },
+  {
+    "archive": "Papercut.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "persa-short-editing.zip",
+    "status": "staged",
+    "folder": "persa-short-editing"
+  },
+  {
+    "archive": "Roblox-Shorts-Skill.zip",
+    "status": "staged",
+    "folder": "Roblox-Shorts-Skill"
+  },
+  {
+    "archive": "roblox-shorts-v2.zip",
+    "status": "staged",
+    "folder": "roblox-shorts-v2"
+  },
+  {
+    "archive": "sensblox-style-skill.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "video-use-main.zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "vlog-edits-skill.zip",
+    "status": "already published"
+  },
+  {
+    "archive": "zack-d-films-style-skill (1).zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "zack-d-films-style-skill.zip",
+    "status": "duplicate",
+    "of": "zack-d-films-style-skill (1).zip"
+  },
+  {
+    "archive": "zelva-style-skill (1).zip",
+    "status": "already present or name collision"
+  },
+  {
+    "archive": "zelva-style-skill.zip",
+    "status": "duplicate",
+    "of": "zelva-style-skill (1).zip"
+  }
+]

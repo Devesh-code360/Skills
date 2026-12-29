@@ -1,0 +1,68 @@
+CAROUSEL GENERATOR KIT — 60-second install
+(You do 4 things. Claude does the rest.)
+
+────────────────────────────────────────────────────────
+1) UNZIP this kit.
+
+2) DRAG the two folders — ".claude" and "carousel" — into your project folder
+   (an empty folder is fine). It should look like:
+
+       your-project/
+         ├── .claude/         ← the skill
+         └── carousel/        ← assets, scripts, knowledge
+
+3) ONE-TIME setup, in a terminal inside your project:
+
+       pip install playwright requests python-dotenv
+       playwright install chromium
+
+   NO API KEY NEEDED. Backgrounds are painted on your own machine — nothing is
+   uploaded, nothing is charged.
+
+4) Open Claude Code in your project. Open
+   "START-HERE-paste-into-Claude-Code.txt", copy everything, paste it in.
+
+Claude will ask which style you want, then a few questions about your topic,
+show you a plan, and after you say "go" it builds the whole carousel into
+carousel/output/.
+────────────────────────────────────────────────────────
+
+WHAT IT MAKES
+  Seven 1080x1350 (4:5) Instagram slides, rendered at 2x — 2160x2700 real pixels.
+  Backgrounds are painted in code or use real licensed photos. Every headline,
+  chart, label and number is rendered by a template in a real browser, so text is
+  always sharp and always spelled correctly. Nothing is made by an image model.
+
+  A six-slide set builds in about 17 seconds and costs nothing.
+
+USING YOUR OWN STYLE
+  The kit ships with three styles. To use your own look, tell Claude when it asks
+  and give it the path to your style-sheet image. It reads the sheet — the palette,
+  the rules, the type treatment, the slide anatomy — and builds a matching template,
+  then validates the chart colours before using them.
+
+  A style sheet is ONE image showing: your palette with hex codes, your rules
+  (e.g. "all type is white", "red is only ever a block, never type"), a type
+  specimen, the components, and a sketch of the slide layout. The three bundled
+  sheets in carousel/assets/styles/ are examples — copy their structure.
+
+WHAT'S INSIDE (you don't need to touch these — they're for Claude)
+  carousel/assets/styles/         -> the three bundled style sheets
+  carousel/knowledge/             -> the rules Claude follows, including how to read
+                                     a new style sheet and turn it into a template
+  carousel/scripts/bg_local.html  -> the local background painter (no API)
+  carousel/scripts/template*.html -> one template per style
+  carousel/scripts/carousel_*.py  -> the pipeline: plan -> backgrounds -> render -> export
+  carousel/scripts/capture.py     -> screenshots real charts from the web, with credit
+  carousel/scripts/fetch_photos.py-> fetches freely-licensed photos + records credits
+  .claude/skills/carousel/SKILL.md-> the skill Claude runs
+
+COMMANDS (Claude runs these for you)
+  python3 carousel/scripts/carousel_run.py init "<topic>"   -> new run + plan.json
+  python3 carousel/scripts/carousel_run.py build <run>      -> backgrounds, render, export
+  python3 carousel/scripts/carousel_localbg.py --preview    -> see every background scene
+
+A NOTE ON IMAGES AND FACTS
+  The kit only uses freely-licensed or public-domain photographs and records the
+  credit for each one. It sources numbers from primary documents and prints the
+  source on the slide. Keep it that way — it is what makes the output publishable.

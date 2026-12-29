@@ -1,0 +1,294 @@
+<!doctype html>
+<!--
+  COBALT GROOVE COLLAGE — carousel slide template (1080x1350, 4:5).
+  Sheet: carousel/assets/styles/cobalt.png · spec: carousel/knowledge/style-cobalt.md
+
+  The sheet's rules, as the template enforces them:
+    - COBALT #1E5CA6 IS THE ONLY BACKGROUND, NEVER TYPE. The photo plate is pre-flattened
+      to the exact swatch by cobalt_prep.py, so the stage colour and the photo are one field.
+    - MARIGOLD #EBA21E IS FOR LETTERS AND STARS ONLY. Every glyph on the slide is marigold;
+      nothing marigold ever sits on the subject's face.
+    - CRIMSON #B5161C IS A LINE, NEVER A FILL: callout frames, the tag box, the scribble.
+    - RUST AND PEACH LIVE ONLY IN THE PHOTOGRAPH. No CSS here uses them.
+    - EVERY CALLOUT IS A MAGNIFIED CROP OF THE SAME PHOTO (or its hat-up twin, alt_file);
+      max three per slide; square hairline frames.
+    - ONE TYPEFACE FOR ALL HEADLINE WORDS (Caprasimo); no outlines, shadows or gradients.
+      Words orbit the subject and never sit together on one line.
+    - GRAIN COVERS EVERYTHING EQUALLY: one noise layer on top of every other layer.
+
+  Layers (z): plate 1 · words behind 2 · subject cutout 3 · words 4 · callouts 5 ·
+              stars + scribble 6 · captions / tag / header 7 · grain 9
+  Per-slide knobs come from __SLIDE_JSON__ (see knowledge/style-cobalt.md).
+
+  MOTION (cobalt_motion.py): window.__setT(t) poses every detail for time t, a pure function of t
+  that repeats every S.loop / P.loop seconds (default 8), so the MP4 loops without a seam. The photo
+  never moves. Frame 0 is the finished design (scribble drawn, callouts at rest). Never calling
+  __setT leaves the slide exactly as the static render has always been.
+-->
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cobalt:#1E5CA6; --denim:#13396E; --marigold:#EBA21E; --crimson:#B5161C;
+    --groove:'Caprasimo','Cooper Black',Georgia,serif;
+    --cond:'Barlow Condensed','Arial Narrow',sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1350px;background:var(--cobalt)}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--cobalt);
+         color:var(--marigold);-webkit-font-smoothing:antialiased}
+  .plate,.subject{position:absolute;left:0;width:1080px;height:1350px;display:block}
+  .plate{z-index:1} .subject{z-index:3}
+  .w{position:absolute;font-family:var(--groove);font-weight:400;line-height:1;white-space:nowrap;
+     color:var(--marigold);transform-origin:50% 60%}
+  .w.behind{z-index:2} .w.front{z-index:4}
+  .callout{position:absolute;z-index:5;background-repeat:no-repeat;outline:2.5px solid var(--crimson)}
+  .callout .echo{position:absolute;inset:0;transform:translate(9px,-9px);
+                 outline:2px solid var(--crimson);opacity:.75}
+  .deco{position:absolute;z-index:6;overflow:visible}
+  .cap,.tag,.trio,.hdr{position:absolute;z-index:7;font-family:var(--cond);text-transform:uppercase;
+                       color:var(--marigold)}
+  .cap{font-weight:600;line-height:1.13;letter-spacing:.025em}
+  .cap b{font-weight:700}
+  .trio{font-weight:700;font-size:30px;letter-spacing:.16em;white-space:nowrap}
+  .tag{font-weight:700;font-size:26px;letter-spacing:.16em;padding:7px 14px 6px 16px;
+       outline:2px solid var(--crimson);white-space:nowrap}
+  .tag .arr{display:inline-block}
+  .hdr{top:42px;font-weight:700;font-size:22px;letter-spacing:.2em}
+  .hdr.l{left:86px} .hdr.r{right:86px}
+  .grain{position:absolute;inset:0;z-index:9;pointer-events:none;mix-blend-mode:overlay;opacity:.55}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <img class="plate" id="plate" src="__BG__" alt="">
+  <img class="subject" id="subject" src="__SUBJECT__" alt="">
+  <canvas class="grain" id="grain" width="1080" height="1350"></canvas>
+</div>
+<script>
+(function () {
+  window.__ready = false;
+  var S = __SLIDE_JSON__, P = __PLAN_JSON__;
+  var ALT = "__ALT__", BG = "__BG__";
+  var stage = document.getElementById('stage');
+  var dy = S.dy || 0;
+  var NS = 'http://www.w3.org/2000/svg';
+  // what __setT moves: every element keeps its rest pose so motion is an offset from it
+  var M = {words: [], stars: [], callouts: [], scribble: null, arrow: null};
+
+  document.getElementById('plate').style.top = dy + 'px';
+  var sub = document.getElementById('subject');
+  if (sub.getAttribute('src')) sub.style.top = dy + 'px'; else sub.remove();
+
+  function el(tag, cls, css, html) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (css) Object.assign(e.style, css);
+    if (html != null) e.innerHTML = html;
+    stage.appendChild(e);
+    return e;
+  }
+  function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  // ---- header: handle left, counter right
+  el('div', 'hdr l', null, esc(P.handle || ''));
+  el('div', 'hdr r', null, String(S.index).padStart(2,'0') + ' / ' + String(P.total).padStart(2,'0'));
+
+  // ---- groovy words. mode "cascade" steps each letter diagonally (B·A·B·Y on the sheet)
+  (S.words || []).forEach(function (w, wi) {
+    var layer = w.behind ? 'behind' : 'front';
+    if (w.mode === 'cascade') {
+      var st = w.step || [0.42, 0.86], ch = w.t.split('');
+      ch.forEach(function (c, i) {
+        var r = (w.rot || 4) * (i % 2 ? -1 : 1);
+        var e = el('div', 'w ' + layer, {left: (w.x + i * st[0] * w.size) + 'px', top: (w.y + i * st[1] * w.size) + 'px',
+          fontSize: w.size + 'px', transform: 'rotate(' + r + 'deg)'}, esc(c));
+        M.words.push({e: e, rot: r, wave: i, id: wi * 10 + i, size: w.size});
+      });
+    } else {
+      var e = el('div', 'w ' + layer, {left: w.x + 'px', top: w.y + 'px', fontSize: w.size + 'px',
+        letterSpacing: (w.track || 0) + 'em', transform: 'rotate(' + (w.rot || 0) + 'deg)'}, esc(w.t));
+      M.words.push({e: e, rot: w.rot || 0, wave: -1, id: wi * 10, size: w.size});
+    }
+  });
+
+  // ---- callouts: magnified crops of the same photo. Source rect is in 1080-wide photo
+  //      coordinates (before dy); "alt" crops the hat-up twin instead.
+  (S.callouts || []).slice(0, 3).forEach(function (c, ci) {
+    var src = c.src === 'alt' && ALT ? ALT : BG;
+    var k = c.w / c.sw, h = Math.round(c.sh * k);
+    var e = el('div', 'callout', {left: c.x + 'px', top: c.y + 'px', width: c.w + 'px', height: h + 'px',
+      backgroundImage: 'url(' + src + ')', backgroundSize: (1080 * k) + 'px ' + (1350 * k) + 'px',
+      backgroundPosition: (-c.sx * k) + 'px ' + (-c.sy * k) + 'px'});
+    var echo = document.createElement('div');
+    echo.className = 'echo';
+    e.appendChild(echo);
+    M.callouts.push({e: e, echo: echo, c: c, k: k, h: h, i: ci});
+  });
+
+  // ---- stars (marigold): "burst" = the sheet's hand-cut star with one long ray, "star" = 5-point
+  function starPts(cx, cy, rays, inner) {
+    var pts = [], n = rays.length;
+    rays.forEach(function (r, i) {
+      var a = r[0] * Math.PI / 180, b = (r[0] + (((rays[(i + 1) % n][0] - r[0]) + 360) % 360) / 2) * Math.PI / 180;
+      pts.push((cx + Math.cos(a) * r[1]).toFixed(1) + ',' + (cy + Math.sin(a) * r[1]).toFixed(1));
+      pts.push((cx + Math.cos(b) * inner).toFixed(1) + ',' + (cy + Math.sin(b) * inner).toFixed(1));
+    });
+    return pts.join(' ');
+  }
+  var BURST = [[-104, 112], [-28, 70], [52, 178], [128, 64], [196, 86]];
+  var FIVE = [[-90, 100], [-18, 100], [54, 100], [126, 100], [198, 100]];
+  (S.stars || []).forEach(function (s, si) {
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('class', 'deco');
+    svg.setAttribute('viewBox', '-200 -200 400 400');
+    var size = s.s || 200;
+    Object.assign(svg.style, {left: (s.x - size / 2) + 'px', top: (s.y - size / 2) + 'px',
+      width: size + 'px', height: size + 'px', transform: 'rotate(' + (s.rot || 0) + 'deg)'});
+    var p = document.createElementNS(NS, 'polygon');
+    p.setAttribute('points', s.kind === 'star' ? starPts(0, 0, FIVE, 42) : starPts(0, 0, BURST, 30));
+    p.setAttribute('fill', '#EBA21E');
+    p.setAttribute('stroke', '#EBA21E'); p.setAttribute('stroke-width', '6'); p.setAttribute('stroke-linejoin', 'round');
+    svg.appendChild(p);
+    stage.appendChild(svg);
+    M.stars.push({e: svg, rot: s.rot || 0, kind: s.kind, i: si});
+  });
+
+  // ---- the crimson scribble (a line, never a fill)
+  if (S.scribble) {
+    var sc = S.scribble, svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('class', 'deco');
+    svg.setAttribute('viewBox', '0 0 600 180');
+    // keep the whole signature inside the frame (40px bottom margin)
+    var top = Math.min(sc.y, 1350 - 40 - sc.w * 0.3);
+    Object.assign(svg.style, {left: sc.x + 'px', top: top + 'px', width: sc.w + 'px', height: (sc.w * 0.3) + 'px',
+      transform: 'rotate(' + (sc.rot || 0) + 'deg)'});
+    var path = document.createElementNS(NS, 'path');
+    path.setAttribute('d', 'M0 150 C70 150 130 147 178 139 C206 134 222 98 230 58 C236 26 230 6 216 13 ' +
+      'C200 22 196 84 206 126 C213 158 232 166 248 148 C265 128 282 86 302 72 C320 60 343 72 337 100 ' +
+      'C331 128 300 140 286 127 C304 136 344 140 392 138 L600 134');
+    path.setAttribute('fill', 'none'); path.setAttribute('stroke', '#B5161C');
+    path.setAttribute('stroke-width', '6'); path.setAttribute('stroke-linecap', 'round');
+    path.setAttribute('stroke-linejoin', 'round');
+    svg.appendChild(path);
+    stage.appendChild(svg);
+    M.scribble = path;
+  }
+
+  // ---- captions, trio line, boxed tag
+  if (S.cap) {
+    var c = S.cap;
+    el('div', 'cap', {left: c.x + 'px', top: c.y + 'px', width: (c.w || 600) + 'px', fontSize: (c.size || 32) + 'px'},
+      esc(c.text).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>'));
+  }
+  if (S.trio) el('div', 'trio', {left: S.trio.x + 'px', top: S.trio.y + 'px'}, esc(S.trio.text));
+  if (S.tag) {
+    var tg = el('div', 'tag', {left: S.tag.x + 'px', top: S.tag.y + 'px'},
+      esc(S.tag.text).replace('→', '<span class="arr">→</span>'));
+    M.arrow = tg.querySelector('.arr');
+  }
+
+  // ---- grain over everything, equally (seeded per slide). Frame 0 is the static render's grain;
+  //      the motion render cycles through GRAIN_FRAMES fresh fields, like real film.
+  var g = document.getElementById('grain'), ctx = g.getContext('2d');
+  var GRAIN_FRAMES = 8, grains = [], shown = -1;
+  function grainField(n) {
+    var img = ctx.createImageData(1080, 1350), d = img.data, seed = (S.index || 1) * 9301 + 49297 + n * 7919;
+    function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+    for (var i = 0; i < d.length; i += 4) {
+      var v = 128 + (rnd() + rnd() + rnd() - 1.5) * (S.grain || 70);
+      d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255;
+    }
+    return img;
+  }
+  function showGrain(n) {
+    if (n === shown) return;
+    if (!grains[n]) grains[n] = grainField(n);
+    ctx.putImageData(grains[n], 0, 0);
+    shown = n;
+  }
+  showGrain(0);
+
+  // ---- motion: pose every detail for time t (seconds). Every term repeats within LOOP, and every
+  //      term is 0 at t = 0, so frame 0 is the rest pose. Hand-made things "boil" on 6 fps steps
+  //      (stop-motion collage); the stars and letters glide.
+  var LOOP = S.loop || P.loop || 8, TAU = Math.PI * 2;
+  function hj(a, b) { var x = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; }
+  function ease(x) { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); }
+  var scribLen = M.scribble ? M.scribble.getTotalLength() : 0;
+
+  window.__setT = function (t) {
+    t = ((t % LOOP) + LOOP) % LOOP;
+    var boil = Math.floor(t * 6) % (LOOP * 6);          // 6 fps hand-made jitter
+    var calm = boil === 0 ? 0 : 1;                       // frame 0 sits exactly at rest
+
+    // letters: cascades ripple as a wave (2 s), single words float (4 s); both boil a touch
+    M.words.forEach(function (w) {
+      var bob, sway;
+      if (w.wave >= 0) {
+        bob = 10 * (Math.sin(TAU * t / 2 - w.wave * 0.7) - Math.sin(-w.wave * 0.7));
+        sway = 3 * (Math.sin(TAU * t / 2 - w.wave * 0.7 + 1) - Math.sin(-w.wave * 0.7 + 1));
+      } else {
+        bob = 6 * Math.sin(TAU * t / 4 + (w.id % 7));
+        bob -= 6 * Math.sin(w.id % 7);
+        sway = 1.2 * Math.sin(TAU * t / 8 + w.id);
+        sway -= 1.2 * Math.sin(w.id);
+      }
+      var jx = calm * 1.2 * hj(w.id, boil), jr = calm * 0.5 * hj(w.id + 50, boil);
+      w.e.style.transform = 'translate(' + jx.toFixed(2) + 'px,' + bob.toFixed(2) + 'px) rotate(' +
+        (w.rot + sway + jr).toFixed(2) + 'deg)';
+    });
+
+    // stars: the burst rocks and breathes; the little star turns two points per loop and twinkles
+    M.stars.forEach(function (s) {
+      var r, k;
+      if (s.kind === 'star') {
+        r = s.rot + 144 * t / LOOP;
+        k = 1 + 0.16 * Math.pow(0.5 - 0.5 * Math.cos(TAU * t / 2), 6);
+      } else {
+        r = s.rot + 7 * Math.sin(TAU * t / LOOP + s.i);
+        r -= 7 * Math.sin(s.i);
+        k = 1 + 0.05 * (1 - Math.cos(TAU * t / 2));
+      }
+      s.e.style.transform = 'rotate(' + r.toFixed(2) + 'deg) scale(' + k.toFixed(4) + ')';
+    });
+
+    // callouts: the magnified crop breathes like a loupe (4 s); the echo frame boils
+    M.callouts.forEach(function (o) {
+      var z = 1 + 0.045 * (0.5 - 0.5 * Math.cos(TAU * t / 4 + 0 * o.i)), k = o.k * z, c = o.c;
+      var cx = c.sx + c.sw / 2, cy = c.sy + c.sh / 2;
+      o.e.style.backgroundSize = (1080 * k) + 'px ' + (1350 * k) + 'px';
+      o.e.style.backgroundPosition = (c.w / 2 - cx * k) + 'px ' + (o.h / 2 - cy * k) + 'px';
+      var ex = 9 + calm * 2.2 * hj(o.i + 20, boil), ey = -9 + calm * 2.2 * hj(o.i + 40, boil);
+      o.echo.style.transform = 'translate(' + ex.toFixed(2) + 'px,' + ey.toFixed(2) + 'px)';
+    });
+
+    // scribble: signed, then once per loop the pen lifts it off and signs it again
+    if (M.scribble) {
+      var L = scribLen, off = 0;
+      if (t >= 0.8 && t < 1.25) off = -L * ease((t - 0.8) / 0.45);          // wiped from the start
+      else if (t >= 1.25 && t < 2.65) off = L * (1 - ease((t - 1.25) / 1.4)); // signed again
+      M.scribble.setAttribute('stroke-dasharray', L + ' ' + L);
+      M.scribble.setAttribute('stroke-dashoffset', off.toFixed(2));
+    }
+
+    // "Swipe →": the arrow nudges right once a second
+    if (M.arrow) {
+      var ph = t % 1, nx = ph < 0.5 ? 9 * ease(ph / 0.5) : 9 * (1 - ease((ph - 0.5) / 0.5));
+      M.arrow.style.transform = 'translateX(' + nx.toFixed(2) + 'px)';
+    }
+
+    // grain: a fresh field every 1/12 s, cycling GRAIN_FRAMES (96 steps per 8 s loop divides evenly)
+    showGrain(Math.floor(t * 12) % GRAIN_FRAMES);
+  };
+  window.__loop = LOOP;
+
+  document.fonts.ready.then(function () { window.__ready = true; });
+})();
+</script>
+</body>
+</html>
