@@ -1,0 +1,15 @@
+{"narrator": {"voice": "bm_george", "speed": 1.06},
+ "lines": [
+  {"text": "A bunker outside Moscow. Nineteen eighty-three.", "gap": 0.3},
+  {"text": "Just after midnight, the alarm goes off.", "gap": 0.2},
+  {"text": "The satellites say America has launched a nuclear missile.", "gap": 0.2},
+  {"text": "Then four more.", "gap": 0.35},
+  {"text": "Officer Stanislav Petrov is supposed to report it.", "gap": 0.15},
+  {"text": "If he does, Moscow could fire back.", "gap": 0.3},
+  {"text": "But the ground radar shows nothing.", "gap": 0.25},
+  {"text": "So he decides not to believe the computer.", "gap": 0.3},
+  {"text": "He calls it a false alarm.", "gap": 0.2},
+  {"text": "And waits.", "gap": 0.7},
+  {"text": "Nothing comes.", "gap": 0.35},
+  {"text": "It was sunlight, bouncing off the clouds.", "gap": 0.6}
+ ]}

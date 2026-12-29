@@ -1,6 +1,6 @@
 # Skills
 
-An initial collection of video editing instruction packages.
+Video editing skills and related tools, organized by upstream archive.
 
 | Package | Purpose |
 | --- | --- |
@@ -8,4 +8,4 @@ An initial collection of video editing instruction packages.
 | gym-edits | Fitness video editing |
 | vlog-edits | Vlog editing |
 
-Each directory retains its upstream files and MIT license. Other packages are being reviewed for duplicate content and redistribution terms before publication.
+Additional packages are organized in their own directories. Their upstream license files are retained. The archive inventory records duplicates and packages awaiting license review. Audio and video files were omitted from the newly added packages.

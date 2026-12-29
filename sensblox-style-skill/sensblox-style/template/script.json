@@ -1,0 +1,17 @@
+{"narrator": {"voice": "am_puck", "speed": 1.05},
+ "phone": {"voice": "af_nicole", "speed": 0.95, "gain": 0.8},
+ "lines": [
+  {"text": "In our town, every house hangs a lantern before sunset.", "gap": 0.25},
+  {"text": "Because at night, the fog rolls in from the sea.", "gap": 0.2},
+  {"text": "And the fog takes anything that isn't in the light.", "gap": 0.4},
+  {"text": "Tonight, I was the last kid home.", "gap": 0.2},
+  {"text": "I lit my lantern, and it flickered out.", "gap": 0.35},
+  {"text": "The fog swallowed the street, house by house.", "gap": 0.2},
+  {"text": "I ran inside and pointed my flashlight at the door.", "gap": 0.35},
+  {"text": "Then something knocked. Three times.", "gap": 0.35},
+  {"v": "p", "text": "Let me in! I'm scared!", "gap": 0.3},
+  {"text": "It was my little sister's voice.", "gap": 0.25},
+  {"text": "But my sister was asleep upstairs.", "gap": 0.5},
+  {"text": "So I held the light on that door until sunrise.", "gap": 0.25},
+  {"text": "The next night, I hung two lanterns.", "gap": 0.6}
+ ]}

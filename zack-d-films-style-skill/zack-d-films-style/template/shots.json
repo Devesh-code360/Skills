@@ -1,0 +1,10 @@
+{"sound": {"key": "D",
+  "chords": [[0, "i"], ["shark", "VI"], ["humpback", "iv"], ["breathing", "V"], ["surface", "I"]],
+  "heart": ["dark", "surface"],
+  "hits": ["bump", "teeth", "spat"],
+  "boom": ["mouth"],
+  "silence": ["mouth", "humpback"],
+  "release": "surface",
+  "shimmer": "alive",
+  "whoosh_cuts": false},
+ "shots": []}

@@ -1,0 +1,22 @@
+{
+ "word": "PRECISION",
+ "side": "right",
+ "opening": ["training@15.0", {"at": "training@84.0", "z": [1.1, 1.19], "c": [0.56, 0.46]}, {"at": "training@93.6", "z": 1.22, "c": [0.58, 0.45]}, "training@466.4"],
+ "jolt": {"at": "fight@163.0", "z": [1.1, 1.24], "c": [0.58, 0.42]},
+ "title": {"at": "training@294.0", "z": [1.24, 1.32], "c": [0.62, 0.42]},
+ "training": [
+  {"at": "training@47.5", "c": [0.47, 0.45]}, {"at": "training@240.4", "c": [0.35, 0.5]}, "training@186.5", {"at": "training@425.4", "z": [1.12, 1.22]},
+  "training@400.6", "training@278.3", "training@172.0", "training@199.0", {"at": "training@366.6", "c": [0.5, 0.42]}, {"at": "training@442.5", "z": [1.16, 1.24], "c": [0.4, 0.55]},
+  "training@174.5", "training@351.0", "training@119.0", {"at": "training@386.7", "hit": 387.2}, "training@134.5", "training@397.8",
+  "training@348.3", "training@126.2", "training@217.2", "training@229.0", "training@466.4", {"at": "training@280.9", "z": [1.04, 1.16]}
+ ],
+ "exchanges": [{"at": "fight@94.7", "hit": 95.24, "z": [1.38, 1.42], "c": [0.545, 0.468]}, {"at": "fight@156.4", "hit": 156.68}],
+ "punch": "fight@165.2",
+ "reaction": "fight@158.7",
+ "win": "fight@111.48",
+ "ending": {"at": "fight@111.48", "z": 1.3, "c": [0.36, 0.36]},
+ "celebration": ["fight@112.6"],
+ "cinema": {"freeze": {"to": 6.9, "slow_at": 4.0}, "reaction": {"to": 3.0}, "shout": {"to": 7.7, "slow_at": 5.9}, "ending": {"from": 0.3, "to": 4.3}},
+ "people": {"fighter": "the boxer in silver shorts with silver and black gloves", "opponent": "the boxer in black shorts with red gloves", "reactor": "the referee in the light blue shirt", "arena": "a dark boxing arena, red and white ring ropes, crowd out of focus", "pronoun": "his"},
+ "look": {"teal": 0.52, "exposure": 0}
+}

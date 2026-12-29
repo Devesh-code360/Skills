@@ -1,0 +1,89 @@
+{
+ "duration": 33.097,
+ "sentences": [
+  {
+   "i": 0,
+   "v": "n",
+   "text": "A bunker outside Moscow. Nineteen eighty-three.",
+   "start": 0.3,
+   "end": 3.761
+  },
+  {
+   "i": 1,
+   "v": "n",
+   "text": "Just after midnight, the alarm goes off.",
+   "start": 4.061,
+   "end": 6.712
+  },
+  {
+   "i": 2,
+   "v": "n",
+   "text": "The satellites say America has launched a nuclear missile.",
+   "start": 6.912,
+   "end": 10.696
+  },
+  {
+   "i": 3,
+   "v": "n",
+   "text": "Then four more.",
+   "start": 10.896,
+   "end": 12.124
+  },
+  {
+   "i": 4,
+   "v": "n",
+   "text": "Officer Stanislav Petrov is supposed to report it.",
+   "start": 12.474,
+   "end": 16.044
+  },
+  {
+   "i": 5,
+   "v": "n",
+   "text": "If he does, Moscow could fire back.",
+   "start": 16.194,
+   "end": 18.567
+  },
+  {
+   "i": 6,
+   "v": "n",
+   "text": "But the ground radar shows nothing.",
+   "start": 18.867,
+   "end": 21.146
+  },
+  {
+   "i": 7,
+   "v": "n",
+   "text": "So he decides not to believe the computer.",
+   "start": 21.396,
+   "end": 24.291
+  },
+  {
+   "i": 8,
+   "v": "n",
+   "text": "He calls it a false alarm.",
+   "start": 24.591,
+   "end": 26.7
+  },
+  {
+   "i": 9,
+   "v": "n",
+   "text": "And waits.",
+   "start": 26.9,
+   "end": 27.802
+  },
+  {
+   "i": 10,
+   "v": "n",
+   "text": "Nothing comes.",
+   "start": 28.503,
+   "end": 29.61
+  },
+  {
+   "i": 11,
+   "v": "n",
+   "text": "It was sunlight, bouncing off the clouds.",
+   "start": 29.96,
+   "end": 32.498
+  }
+ ]
+}

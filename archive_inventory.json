@@ -1,0 +1,298 @@
+[
+  {
+    "archive": "amethyst-skill.zip",
+    "status": "staged",
+    "folder": "amethyst-skill"
+  },
+  {
+    "archive": "animated-story-kit.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Arcade-Motion-Graphics-Skill.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Canvas.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Carousel-Generator-Kit (1).zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Carousel-Generator-Kit (2).zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Carousel-Generator-Kit 0$ (1).zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Carousel-Generator-Kit 0$ (2).zip",
+    "status": "duplicate",
+    "of": "Carousel-Generator-Kit 0$ (1).zip"
+  },
+  {
+    "archive": "Carousel-Generator-Kit 0$.zip",
+    "status": "duplicate",
+    "of": "Carousel-Generator-Kit 0$ (1).zip"
+  },
+  {
+    "archive": "Carousel-Generator-Kit.zip",
+    "status": "duplicate",
+    "of": "Carousel-Generator-Kit (1).zip"
+  },
+  {
+    "archive": "Carousel-Kit (1).zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Carousel-Kit (4).zip",
+    "status": "duplicate",
+    "of": "Carousel-Kit (1).zip"
+  },
+  {
+    "archive": "Carousel-Kit.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "carousel-studio.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "carousels-on-steroids-skill.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "claude-video-effects-main.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Complete landing page built.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Content-Machine.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "cortex-skill.zip",
+    "status": "staged",
+    "folder": "cortex-skill"
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Documentary-Depth.zip",
+    "status": "duplicate",
+    "of": "Documentary-Depth (1).zip"
+  },
+  {
+    "archive": "drama-autopilot.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "earshot-main.zip",
+    "status": "staged",
+    "folder": "earshot-main"
+  },
+  {
+    "archive": "eclipse-skill.zip",
+    "status": "staged",
+    "folder": "eclipse-skill"
+  },
+  {
+    "archive": "eyeshine-skill.zip",
+    "status": "staged",
+    "folder": "eyeshine-skill"
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "faceless-videos-skill-v2.zip",
+    "status": "duplicate",
+    "of": "faceless-videos-skill-v2 (1).zip"
+  },
+  {
+    "archive": "faceless-videos-skill.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "faster-whisper-master.zip",
+    "status": "staged",
+    "folder": "faster-whisper-master"
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "status": "staged",
+    "folder": "FFmpeg-master"
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "status": "staged",
+    "folder": "fight-edits-skill"
+  },
+  {
+    "archive": "final-phase-lite-main.zip",
+    "status": "staged",
+    "folder": "final-phase-lite-main"
+  },
+  {
+    "archive": "graphite-skill.zip",
+    "status": "already published"
+  },
+  {
+    "archive": "gym-edits-skill.zip",
+    "status": "already published"
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "status": "staged",
+    "folder": "herk-edit-kit-main"
+  },
+  {
+    "archive": "Hero and craft builder.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "status": "staged",
+    "folder": "hyperframes-main"
+  },
+  {
+    "archive": "lightbox-skill.zip",
+    "status": "staged",
+    "folder": "lightbox-skill"
+  },
+  {
+    "archive": "live-carousel-skill.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill.zip",
+    "status": "duplicate",
+    "of": "Motion-Graphics-V3-Skill (1).zip"
+  },
+  {
+    "archive": "motion-studio-skill.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "NextPhase-Carousel-Styles.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "NextPhase-EditorV2.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "NextPhase-EditorV3.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "NextPhase-Persa-Shorts.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "NextPhase-Screenshare-LongForm.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "NextPhase-Skill-Pack.zip",
+    "status": "duplicate",
+    "of": "NextPhase-Skill-Pack (1).zip"
+  },
+  {
+    "archive": "niche-content-engine.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "niche-machine-skill.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "niche-machine.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "one-prompt-music-video-skill.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Papercut.zip",
+    "status": "staged",
+    "folder": "Papercut"
+  },
+  {
+    "archive": "persa-short-editing.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "Roblox-Shorts-Skill.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "roblox-shorts-v2.zip",
+    "status": "license review needed"
+  },
+  {
+    "archive": "sensblox-style-skill.zip",
+    "status": "staged",
+    "folder": "sensblox-style-skill"
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "status": "staged",
+    "folder": "skylight-skill"
+  },
+  {
+    "archive": "video-use-main.zip",
+    "status": "staged",
+    "folder": "video-use-main"
+  },
+  {
+    "archive": "vlog-edits-skill.zip",
+    "status": "already published"
+  },
+  {
+    "archive": "zack-d-films-style-skill (1).zip",
+    "status": "staged",
+    "folder": "zack-d-films-style-skill"
+  },
+  {
+    "archive": "zack-d-films-style-skill.zip",
+    "status": "duplicate",
+    "of": "zack-d-films-style-skill (1).zip"
+  },
+  {
+    "archive": "zelva-style-skill (1).zip",
+    "status": "staged",
+    "folder": "zelva-style-skill"
+  },
+  {
+    "archive": "zelva-style-skill.zip",
+    "status": "duplicate",
+    "of": "zelva-style-skill (1).zip"
+  }
+]

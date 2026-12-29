@@ -1,0 +1,51 @@
+{
+ "sound": {
+  "key": "D",
+  "chords": [
+   [
+    0,
+    "i"
+   ],
+   [
+    "four",
+    "VI"
+   ],
+   [
+    "ground",
+    "iv"
+   ],
+   [
+    "calls",
+    "V"
+   ],
+   [
+    "nothing@11",
+    "I"
+   ]
+  ],
+  "alarm": [
+   "off",
+   "more"
+  ],
+  "heart": [
+   "officer",
+   "nothing@11"
+  ],
+  "hits": [
+   "off",
+   "four"
+  ],
+  "boom": [
+   "fire"
+  ],
+  "silence": [
+   "waits",
+   "nothing@11"
+  ],
+  "release": "nothing@11",
+  "shimmer": "sunlight",
+  "whoosh_cuts": false
+ },
+ "shots": [],
+ "tail": 0.9
+}

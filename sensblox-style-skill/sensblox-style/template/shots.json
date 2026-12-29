@@ -1,0 +1,10 @@
+{"sound": {"key": "A",
+  "chords": [[0, "i"], ["night", "VI"], ["tonight", "iv"], ["knocked", "V"], ["sunrise", "I"]],
+  "heart": ["knocked", "sunrise"],
+  "hits": ["out", "knocked", "three"],
+  "boom": ["upstairs"],
+  "silence": ["upstairs", "so"],
+  "release": "sunrise",
+  "shimmer": "lanterns",
+  "whoosh_cuts": false},
+ "shots": []}

@@ -1,0 +1,68 @@
+{
+ "duration": 32.766,
+ "sentences": [
+  {
+   "i": 0,
+   "v": "n",
+   "text": "He was diving for lobsters, forty-five feet down.",
+   "start": 0.3,
+   "end": 3.466
+  },
+  {
+   "i": 1,
+   "v": "n",
+   "text": "Then he felt a huge bump, and everything went dark.",
+   "start": 3.716,
+   "end": 6.66
+  },
+  {
+   "i": 2,
+   "v": "n",
+   "text": "At first, he thought a shark had got him.",
+   "start": 7.01,
+   "end": 9.174
+  },
+  {
+   "i": 3,
+   "v": "n",
+   "text": "But he felt no teeth, and no pain.",
+   "start": 9.374,
+   "end": 11.483
+  },
+  {
+   "i": 4,
+   "v": "n",
+   "text": "He was inside a whale's mouth.",
+   "start": 11.833,
+   "end": 13.646
+  },
+  {
+   "i": 5,
+   "v": "n",
+   "text": "A humpback feeding on small fish had scooped him up by accident.",
+   "start": 14.146,
+   "end": 18.034
+  },
+  {
+   "i": 6,
+   "v": "n",
+   "text": "He still had air, so he kept breathing, and thought about his wife and kids.",
+   "start": 18.334,
+   "end": 22.728
+  },
+  {
+   "i": 7,
+   "v": "n",
+   "text": "About thirty seconds later, the whale rose to the surface, shook its head, and spat him out.",
+   "start": 23.128,
+   "end": 28.156
+  },
+  {
+   "i": 8,
+   "v": "n",
+   "text": "His crewmate pulled him into the boat, bruised, but alive.",
+   "start": 28.506,
+   "end": 31.866
+  }
+ ]
+}
