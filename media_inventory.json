@@ -1,0 +1,2192 @@
+[
+  {
+    "archive": "faster-whisper-master.zip",
+    "path": "faster-whisper-master/benchmark/benchmark.m4a",
+    "included": false
+  },
+  {
+    "archive": "faster-whisper-master.zip",
+    "path": "faster-whisper-master/docker/jfk.flac",
+    "included": false
+  },
+  {
+    "archive": "faster-whisper-master.zip",
+    "path": "faster-whisper-master/tests/data/hotwords.mp3",
+    "included": false
+  },
+  {
+    "archive": "faster-whisper-master.zip",
+    "path": "faster-whisper-master/tests/data/jfk.flac",
+    "included": false
+  },
+  {
+    "archive": "faster-whisper-master.zip",
+    "path": "faster-whisper-master/tests/data/multilingual.mp3",
+    "included": false
+  },
+  {
+    "archive": "faster-whisper-master.zip",
+    "path": "faster-whisper-master/tests/data/physicsworks.wav",
+    "included": false
+  },
+  {
+    "archive": "faster-whisper-master.zip",
+    "path": "faster-whisper-master/tests/data/stereo_diarization.wav",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/apv.mp4",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/av1.mkv",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/av1.mp4",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/eac3.mp4",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/evc.mp4",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/h264.mp4",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/hevc.mp4",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/lcevc.mp4",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/mv_hevc.mov",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/qtrle_mace6.mov",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/vp3.ogg",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/vp8.ogg",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/vvc.mkv",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf-fate/vvc.mp4",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf/peak.wav",
+    "included": false
+  },
+  {
+    "archive": "FFmpeg-master.zip",
+    "path": "FFmpeg-master/tests/ref/lavf/peak_only.wav",
+    "included": false
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "path": "fight-edits/assets/sfx/flash.wav",
+    "included": true
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "path": "fight-edits/assets/sfx/glitch.wav",
+    "included": true
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "path": "fight-edits/assets/sfx/shutter_1.wav",
+    "included": true
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "path": "fight-edits/assets/sfx/shutter_2.wav",
+    "included": true
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "path": "fight-edits/assets/sfx/shutter_3.wav",
+    "included": true
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "path": "fight-edits/assets/sfx/shutter_4.wav",
+    "included": true
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "path": "fight-edits/assets/sfx/static.wav",
+    "included": true
+  },
+  {
+    "archive": "fight-edits-skill.zip",
+    "path": "fight-edits/assets/sfx/tick.wav",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/examples/showcase/ai-edits-everything-raw-vs-edited.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/examples/showcase/ai-edits-everything-reveal.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/examples/showcase/ais-live-ad.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/examples/showcase/youtube-showreel.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/aisoc-app-release/assets/music.mp3",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/aisoc-app-release/final.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/aisoc-hype/assets/music.mp3",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/aisoc-hype/final.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/aisoc-lesson-5-1/assets/lesson-5.1-stitched.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/aisoc-lesson-5-1/assets/lesson-5.1-stitched.wav",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/aisoc-lesson-5-1/final.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/claude-edit-intro/assets/claude-edit-intro.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/claude-edit-intro/assets/music-bed.mp3",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/claude-edit-intro/final.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/clickup-demo/assets/recordings/brain.mp4",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/clickup-demo/assets/recordings/raw/brain.webm",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/clickup-demo/assets/recordings/raw/task.webm",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/clickup-demo/assets/recordings/raw/views.webm",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/clickup-demo/assets/recordings/task.mp4",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/clickup-demo/assets/recordings/views.mp4",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/clickup-demo/final.mp4",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/first-agent-promo/final.mp4",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/golden-ratio-demo/assets/golden-ratio-demo.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/golden-ratio-demo/final.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/hyperframes-sizzle/assets/music.mp3",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/hyperframes-sizzle/final.mp4",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/linear-promo-30s/assets/sfx-twinkle.mp3",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/linear-promo-30s/assets/sfx-whoosh-1.mp3",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/linear-promo-30s/assets/sfx-whoosh-2.mp3",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/linear-promo-30s/assets/warm-pad.mp3",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/linear-promo-30s/final.mp4",
+    "included": true
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/may-shorts-18/assets/may_shorts_18.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/may-shorts-18/final.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/may-shorts-19/assets/may_shorts_19-edit.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/may-shorts-19/assets/may_shorts_19.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/may-shorts-19/assets/may_shorts_19.wav",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/may-shorts-19/final.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/may-shorts-6/assets/may_shorts_6.mp4",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/may-shorts-6/assets/may_shorts_6.wav",
+    "included": false
+  },
+  {
+    "archive": "herk-edit-kit-main.zip",
+    "path": "herk-edit-kit-main/video-projects/may-shorts-6/final.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/.agents/skills/changelog-video/assets/bg-pattern.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/.agents/skills/changelog-video/assets/bgm.mp3",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/.claude/skills/changelog-video/assets/bg-pattern.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/.claude/skills/changelog-video/assets/bgm.mp3",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/docs/public/catalog/assets/1f67e32b14a9ed2e.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/docs/public/catalog/assets/73c4fffc131648df.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/docs/public/catalog/assets/e3da3426014c6290.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/docs/public/catalog/assets/f1f4fe4111dbd265.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/docs/public/catalog/items/apple-money-count/assets/sfx-production.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/docs/public/catalog/items/blue-sweater-intro-video/assets/sfx/integrated-melodic-tech-mix.wav",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/docs/public/catalog/items/nyc-paris-flight/assets/sfx-mix.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/docs/public/catalog/items/vpn-youtube-spot/assets/vpn-sfx.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/cli/src/commands/__fixtures__/anamorphic.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/cli/src/commands/__fixtures__/four-three.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/cli/src/commands/__fixtures__/mpeg4.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/cli/src/commands/__fixtures__/portrait.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/cli/src/commands/__fixtures__/rotated-portrait.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/cli/src/commands/__fixtures__/silent.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/cli/src/commands/__fixtures__/square.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/cli/src/commands/__fixtures__/three-four.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/engine/src/utils/__fixtures__/lying-container/honest.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/engine/src/utils/__fixtures__/lying-container/lying.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/engine/src/utils/__fixtures__/lying-container/overclaim.aac",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/player/tests/perf/fixtures/10-video-grid/sample.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/player/tests/perf/fixtures/sealed-audio-bare/tone.m4a",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/player/tests/perf/fixtures/sealed-audio/tone.m4a",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/animejs-adapter/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/audio-mux-parity/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/audio-mux-parity/src/assets/tone.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/chat/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/chrome-screenshot-bottom-edge/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/css-import-scoping/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/css-spinner-render-compat/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/d3-adapter/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/css-var-fonts/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/mov-prores/output/output.mov",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/mp4-h264-sdr/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/mp4-h265-sdr/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/plan-v2-partial-color/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/plan-v2-partial-color/src/partial-color.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/shader-transition-chunks/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/static-volume-future-set/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/static-volume-future-set/src/assets/silence.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/three-boundary-deferred/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/three-boundary/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/distributed/webm-vp9/output/output.webm",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/dogs-captions/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/fast-capture-gsap/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/font-variant-numeric/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/google-maps-adapter/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/graded-video-transitions/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/graded-video-transitions/src/assets/blue.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/graded-video-transitions/src/assets/green.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/graded-video-transitions/src/assets/red.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/gradient-text-layered-child/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/gsap-call-render-seek/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/gsap-letters-render-compat/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/gsap-redraw-start-and-overlap/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/hdr-hlg-audio-windows/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/hdr-hlg-audio-windows/src/hdr-hlg-audio-delayed.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/hdr-hlg-audio-windows/src/hdr-hlg-audio.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/hdr-hlg-regression/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/hdr-hlg-regression/src/hdr-hlg-clip.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/hdr-regression/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/hdr-regression/src/hdr-clip.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/heygen-promo-preview-assets/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/hf2550-video-subcomposition-ghost/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/hf2550-video-subcomposition-ghost/src/staged_bea3803b37370134.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/html-dir-rtl/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/iframe-render-compat/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/leaflet-adapter/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/many-cuts/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/mapbox-adapter/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/maplibre-adapter/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/missing-host-comp-id/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/missing-host-comp-id/src/silence.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/nested-sequential-video-local-start/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/nested-sequential-video-local-start/src/media/source.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/nested-subcomp-depth-3/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/overlay-montage-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/page-side-shader-compositor-render-compat/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/page-side-shader-compositor-render-compat/src/silent.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/page-side-shader-compositor-unavailable/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/page-side-shader-compositor-unavailable/src/silent.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/parallel-capture-regression/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/pip-video-late-host/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/portrait-edge-bleed/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/portrait-edge-bleed/src/sample.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/raf-ball-render-compat/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/random-stagger-workers/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/render-symlinked-assets/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/render-video-overlay-stretch/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/render-video-overlay-stretch/src/clip.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/software-beginframe-yoyo-compositor/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/spanish-empire-cdn-inline/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/speed-ramp/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/speed-ramp/src/assets/counter.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/speed-ramp/src/assets/sweep.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/static-dedup-nested-visibility/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-1-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-10-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-11-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-12-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-13-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-15-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-16-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-17-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-18-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-2-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-3-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-4-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-5-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-6-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-7-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-8-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/style-9-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/sub-comp-class-selector/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/sub-comp-height-percent/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/sub-comp-id-selector/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/sub-comp-t0/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/sub-composition-video/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/subcomp-bare-fragment/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/timed-descendant-visibility/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/timers-on-film-time/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/typegpu-adapter/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/variables-prod/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/variables-prod/src/silence.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/vfr-screen-recording/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/vfr-screen-recording/src/clip.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/video-hfid-no-id/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/video-hfid-no-id/src/clip.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/vignelli-stacking/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/webgl-video-texture-render-compat/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/webgl-video-texture-render-compat/src/clip.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/webm-transparency/output/output.webm",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/producer/tests/wysiwyg-subcomp-css/output/output.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/studio/tests/e2e/fixtures/aroll-backdrop/assets/aroll.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/studio/tests/e2e/fixtures/design-panel-qa/assets/test.mp4",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/studio/tests/e2e/fixtures/fade-handles/assets/tone.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/studio/tests/e2e/fixtures/graded-video-transitions/assets/blue.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/studio/tests/e2e/fixtures/graded-video-transitions/assets/green.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/studio/tests/e2e/fixtures/graded-video-transitions/assets/red.mp4",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/packages/studio/tests/fixtures/clip-600s.webm",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/registry/blocks/apple-money-count/assets/sfx-production.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/registry/blocks/blue-sweater-intro-video/assets/sfx/integrated-melodic-tech-mix.wav",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/registry/blocks/nyc-paris-flight/assets/sfx-mix.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/registry/blocks/vpn-youtube-spot/assets/vpn-sfx.wav",
+    "included": false
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/chime.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/click-soft.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/click.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/error.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/glitch-1.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/glitch-2.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/glitch-3.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/impact-bass-1.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/impact-bass-2.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/key-press.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/notification.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/ping.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/pop.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/riser.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/sparkle.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/typing.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/whoosh-cinematic.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/whoosh-short.mp3",
+    "included": true
+  },
+  {
+    "archive": "hyperframes-main.zip",
+    "path": "hyperframes-main/skills/media-use/audio/assets/sfx/whoosh.mp3",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/click_3.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/click_2.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/click_1.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/swish.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/boom_1.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/click_4.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/boom_2.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/boom_3.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/pop_5.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/pop_4.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/glitch.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/pop_3.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/mask_hit.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/pop_2.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/pop_1.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/whoosh_boom.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/thump.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/riser_drop.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/drop.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/prerise.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/bleeps.wav",
+    "included": true
+  },
+  {
+    "archive": "Papercut.zip",
+    "path": "papercut/skill/papercut/sfx/ding.wav",
+    "included": true
+  },
+  {
+    "archive": "sensblox-style-skill.zip",
+    "path": "sensblox-style/template/data/narration.wav",
+    "included": false
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/gui.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/pluck.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/wind.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/shimmer.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/swipe.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/draw.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/glitch.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/scribble.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/gear.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/tick_up.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/whoosh_v.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/airy.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/whoosh.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/dull.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/shutter.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/click.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/confirm.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/tick_down.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/bloom.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/pop.wav",
+    "included": true
+  },
+  {
+    "archive": "skylight-skill.zip",
+    "path": "skylight/sfx/notify.wav",
+    "included": true
+  },
+  {
+    "archive": "zack-d-films-style-skill (1).zip",
+    "path": "zack-d-films-style/template/data/narration.wav",
+    "included": false
+  },
+  {
+    "archive": "zelva-style-skill (1).zip",
+    "path": "zelva-style/template/data/narration.wav",
+    "included": false
+  },
+  {
+    "archive": "Complete landing page built.zip",
+    "path": "design_handoff_renovia_landing/design/uploads/hf_20260812_192624_d81aa338-80fb-4f4e-8626-0e6ad7c557b5.mp4",
+    "included": true
+  },
+  {
+    "archive": "Complete landing page built.zip",
+    "path": "design_handoff_renovia_landing/design/uploads/hf_20260812_193439_feb96577-293a-4c96-946d-0e29bc0dc92f.mp4",
+    "included": true
+  },
+  {
+    "archive": "Complete landing page built.zip",
+    "path": "design_handoff_renovia_landing/design/uploads/hf_20260812_193858_d116a414-90bc-4bf7-8bfd-8bbe2d90ded5.mp4",
+    "included": true
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/pby.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/down.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/end.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/captain.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/saved.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/found.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/nobody.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/alone.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/stay.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/spotted.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/deep.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/sub.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/sharks.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/y1945.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/picture.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/sunk.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/days.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/whitetip.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/indianapolis/audio/vo/options.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/first-flight/audio/vo/pilot.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/first-flight/audio/vo/paris.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/first-flight/audio/vo/y1927.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/y1914.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/found.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/nobody.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/caird.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/alive.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/land.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/crush.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/deep.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/going.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/name.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/rescue.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/sinking.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/picture.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/beset.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/well.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/row.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/options.wav",
+    "included": false
+  },
+  {
+    "archive": "Documentary-Depth (1).zip",
+    "path": "documentary-depth/films/endurance/audio/vo/cross.wav",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/sunlit-explainer/example-nuke-volcano/audio/music.mp3",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/sunlit-explainer/example-nuke-volcano/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/sunlit-explainer/example/audio/music.mp3",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/sunlit-explainer/example/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/stickman/example/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/lamplit-ink/example/audio/music.mp3",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/lamplit-ink/example/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/red-ghost/example/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/red-ghost/example-too-tall/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill-v2 (1).zip",
+    "path": "faceless-videos/styles/clay-atlas/example/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill.zip",
+    "path": "faceless-videos/styles/sunlit-explainer/example/audio/music.mp3",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill.zip",
+    "path": "faceless-videos/styles/sunlit-explainer/example/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill.zip",
+    "path": "faceless-videos/styles/lamplit-ink/example/audio/music.mp3",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill.zip",
+    "path": "faceless-videos/styles/lamplit-ink/example/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "faceless-videos-skill.zip",
+    "path": "faceless-videos/styles/red-ghost/example/data/narration.flac",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/encore/src/assets/audio/03-bass.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/encore/src/assets/audio/06-encore.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/encore/src/assets/audio/02-drums.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/encore/src/assets/audio/04-guitar.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/encore/src/assets/audio/01-frontman.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/encore/src/assets/audio/05-full-band.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/offshore/src/assets/audio/06-drop.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/offshore/src/assets/audio/05-send.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/offshore/src/assets/audio/02-board.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/offshore/src/assets/audio/03-build.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/offshore/src/assets/audio/04-quiver.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/offshore/src/assets/audio/01-swell.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/dental/src/assets/audio/04-whitening.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/dental/src/assets/audio/03-implant.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/dental/src/assets/audio/06-book.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/dental/src/assets/audio/02-aligners.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/dental/src/assets/audio/05-shine.webm",
+    "included": false
+  },
+  {
+    "archive": "motion-carousels-skill.zip",
+    "path": "motion-carousels/engines/world3d/examples/dental/src/assets/audio/01-smile.webm",
+    "included": false
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/impact_2.wav",
+    "included": true
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/whoosh.mp3",
+    "included": true
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/swish_1.wav",
+    "included": true
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/pop.mp3",
+    "included": true
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/sweepdown_1.wav",
+    "included": true
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/sparkle.mp3",
+    "included": true
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/riser_2.wav",
+    "included": true
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/riser_1.wav",
+    "included": true
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/subboom_1.wav",
+    "included": true
+  },
+  {
+    "archive": "Motion-Graphics-V3-Skill (1).zip",
+    "path": "motion-graphics-v3/kit/sfx/impact-bass-1.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1/tick.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1/glitch.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1/hit.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/click_3.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/impact_2.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/click_2.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/subtone_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/impact_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/click_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/subtone_2.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/click_4.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/swish_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/clicktrain_4.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/clicktrain_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/explosion_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/clicktrain_2.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/sweepdown_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/clicktrain_3.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/riser_3.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/glitch_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/riser_2.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/riser_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/subboom_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/outro_2.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV1.zip",
+    "path": "NextPhase-EditorV1/skill/editor-v1/sfx/ev1kit/outro_1.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-EditorV2.zip",
+    "path": "NextPhase-EditorV2/skill/editor-v2/music/song.m4a",
+    "included": false
+  },
+  {
+    "archive": "NextPhase-EditorV3.zip",
+    "path": "NextPhase-EditorV3/skill/editor-v3/music/song.m4a",
+    "included": false
+  },
+  {
+    "archive": "NextPhase-Screenshare-LongForm.zip",
+    "path": "NextPhase-Screenshare-LongForm/skill/nextphase-screenshare/sfx/mark.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Screenshare-LongForm.zip",
+    "path": "NextPhase-Screenshare-LongForm/skill/nextphase-screenshare/sfx/click.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Screenshare-LongForm.zip",
+    "path": "NextPhase-Screenshare-LongForm/skill/nextphase-screenshare/sfx/share-off.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Screenshare-LongForm.zip",
+    "path": "NextPhase-Screenshare-LongForm/skill/nextphase-screenshare/sfx/share-on.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Screenshare-LongForm.zip",
+    "path": "NextPhase-Screenshare-LongForm/skill/nextphase-screenshare/sfx/swap.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/swoosh.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/riser.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/whoosh.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/beep.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/ping.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/whoosh-2.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/click.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/confirm.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/futuristic-click.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/magic-reveal.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/keyboard.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/pop.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/vinyl-rewind.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-long-editing/sfx/camera-shutter.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/swoosh.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/riser.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/whoosh.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/beep.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/ping.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/whoosh-2.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/highlighter.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/swell.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/click.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/confirm.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/futuristic-click.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/magic-reveal.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/keyboard.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/pop.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/vinyl-rewind.mp3",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/sfx/camera-shutter.wav",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/src-demo/highlighter-2.wav",
+    "included": false
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/src-demo/highlighter-3.wav",
+    "included": false
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/src-demo/founder-dario.mp4",
+    "included": false
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/src-demo/founder-dario-crop.mp4",
+    "included": true
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/src-demo/highlighter.wav",
+    "included": false
+  },
+  {
+    "archive": "NextPhase-Skill-Pack (1).zip",
+    "path": "NextPhase-Skill-Pack/.claude/skills/nextphase-short-editing/bgm/house-bed-loop.m4a",
+    "included": false
+  },
+  {
+    "archive": "roblox-shorts-v2.zip",
+    "path": "roblox-shorts/town/data/narration.m4a",
+    "included": false
+  }
+]
